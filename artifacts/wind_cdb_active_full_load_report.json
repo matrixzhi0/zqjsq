@@ -1,0 +1,25 @@
+{
+  "mode": "wsd",
+  "table": "wind_time_series_values",
+  "source_label": "WindWSD_CDB_active",
+  "code_count": 7,
+  "row_count": 27636,
+  "metadata_row_count": 7,
+  "fields": [
+    "close"
+  ],
+  "start_date": "2010-01-01",
+  "end_date": "2026-04-09",
+  "options": "Fill=Previous",
+  "fetched_at": "2026-04-09T13:46:10",
+  "per_code_counts": {
+    "CDB1Y.WI": 3948,
+    "CDB2Y.WI": 3948,
+    "CDB3Y.WI": 3948,
+    "CDB5Y.WI": 3948,
+    "CDB7Y.WI": 3948,
+    "CDB10Y.WI": 3948,
+    "CDB30Y.WI": 3948
+  },
+  "dry_run": false
+}

@@ -1,0 +1,86 @@
+[
+  {
+    "issuer_bucket": "cdb",
+    "strategy_family": "long_fixed",
+    "horizon_label": "1M",
+    "count": 888,
+    "avg_gross_hpr": 0.006094485810810811
+  },
+  {
+    "issuer_bucket": "cdb",
+    "strategy_family": "long_fixed",
+    "horizon_label": "3M",
+    "count": 888,
+    "avg_gross_hpr": 0.01747647713963964
+  },
+  {
+    "issuer_bucket": "cdb",
+    "strategy_family": "long_fixed",
+    "horizon_label": "6M",
+    "count": 888,
+    "avg_gross_hpr": 0.03017415322072072
+  },
+  {
+    "issuer_bucket": "cdb",
+    "strategy_family": "roll_short",
+    "horizon_label": "1M",
+    "count": 1110,
+    "avg_gross_hpr": 0.002183548855855856
+  },
+  {
+    "issuer_bucket": "cdb",
+    "strategy_family": "roll_short",
+    "horizon_label": "3M",
+    "count": 1110,
+    "avg_gross_hpr": 0.005599943234234234
+  },
+  {
+    "issuer_bucket": "cdb",
+    "strategy_family": "roll_short",
+    "horizon_label": "6M",
+    "count": 1110,
+    "avg_gross_hpr": 0.009247134063063062
+  },
+  {
+    "issuer_bucket": "treasury",
+    "strategy_family": "long_fixed",
+    "horizon_label": "1M",
+    "count": 1384,
+    "avg_gross_hpr": 0.004646910462427746
+  },
+  {
+    "issuer_bucket": "treasury",
+    "strategy_family": "long_fixed",
+    "horizon_label": "3M",
+    "count": 1384,
+    "avg_gross_hpr": 0.011938055375722543
+  },
+  {
+    "issuer_bucket": "treasury",
+    "strategy_family": "long_fixed",
+    "horizon_label": "6M",
+    "count": 1384,
+    "avg_gross_hpr": 0.022090338092485548
+  },
+  {
+    "issuer_bucket": "treasury",
+    "strategy_family": "roll_short",
+    "horizon_label": "1M",
+    "count": 1730,
+    "avg_gross_hpr": 0.001690352485549133
+  },
+  {
+    "issuer_bucket": "treasury",
+    "strategy_family": "roll_short",
+    "horizon_label": "3M",
+    "count": 1730,
+    "avg_gross_hpr": 0.004576138375722543
+  },
+  {
+    "issuer_bucket": "treasury",
+    "strategy_family": "roll_short",
+    "horizon_label": "6M",
+    "count": 1730,
+    "avg_gross_hpr": 0.007720487132947977
+  }
+]

@@ -1,0 +1,21 @@
+ftp:
+  treasury:
+    short_bp: 5
+    long_bp: 10
+  cdb:
+    short_bp: 8
+    long_bp: 15
+  local_gov:
+    short_bp: 12
+    long_bp: 20
+haircut:
+  treasury: 0.01
+  cdb: 0.02
+  local_gov: 0.04
+margin_liquidity:
+  irs_im_bp: 10
+  irs_vm_bp: 5
+turnover_cost_bp:
+  treasury: 1
+  cdb: 2
+  local_gov: 3

@@ -1,0 +1,369 @@
+- generic [ref=e3]:
+  - generic [ref=e5]:
+    - img [ref=e6] [cursor=pointer]
+    - separator [ref=e8]
+    - generic [ref=e9]: 数据函数-日期序列
+    - img [ref=e10]
+    - img [ref=e12] [cursor=pointer]
+    - separator [ref=e14]
+    - img [ref=e15] [cursor=pointer]
+  - generic [ref=e17]:
+    - navigation [ref=e20]:
+      - generic [ref=e21]:
+        - generic [ref=e23] [cursor=pointer]:
+          - img [ref=e24]
+          - generic "账号详情" [ref=e26]
+        - generic [ref=e27]:
+          - generic [ref=e28] [cursor=pointer]:
+            - img [ref=e29]
+            - generic "数据函数" [ref=e31]
+            - img [ref=e32]
+          - generic "基础函数" [ref=e38] [cursor=pointer]
+          - generic "日期序列" [ref=e43] [cursor=pointer]
+          - generic "实时行情" [ref=e48] [cursor=pointer]
+          - generic "高频序列" [ref=e53] [cursor=pointer]
+          - generic "日内快照" [ref=e58] [cursor=pointer]
+          - generic "历史行情" [ref=e63] [cursor=pointer]
+          - generic "经济数据库(EDB)" [ref=e68] [cursor=pointer]
+          - generic [ref=e70] [cursor=pointer]:
+            - generic "专题报表" [ref=e73]
+            - img [ref=e74]
+        - generic [ref=e76]:
+          - generic [ref=e77] [cursor=pointer]:
+            - img [ref=e78]
+            - generic "特色数据" [ref=e80]
+            - img [ref=e81]
+          - generic "智能选股" [ref=e87] [cursor=pointer]
+          - generic "公告查询" [ref=e92] [cursor=pointer]
+          - generic "期股联动" [ref=e97] [cursor=pointer]
+        - generic [ref=e98]:
+          - generic [ref=e99] [cursor=pointer]:
+            - img [ref=e100]
+            - generic "查询函数" [ref=e102]
+            - img [ref=e103]
+          - generic "日期查询" [ref=e109] [cursor=pointer]
+          - generic "日期偏移" [ref=e114] [cursor=pointer]
+        - generic [ref=e115]:
+          - generic [ref=e116] [cursor=pointer]:
+            - img [ref=e117]
+            - generic "增值付费功能" [ref=e119]
+            - img [ref=e120]
+          - generic "债券中介报价" [ref=e126] [cursor=pointer]
+          - generic "基金实时估值(日)" [ref=e131] [cursor=pointer]
+          - generic "基金实时估值(分钟)" [ref=e136] [cursor=pointer]
+    - main [ref=e138]:
+      - generic [ref=e360]:
+        - generic [ref=e363]:
+          - generic [ref=e364]:
+            - generic [ref=e365]: 选择类型
+            - generic [ref=e366] [cursor=pointer]:
+              - textbox
+              - generic [ref=e367]: 债券
+              - img [ref=e370]
+          - generic [ref=e372]:
+            - generic [ref=e375]:
+              - generic [ref=e376]:
+                - generic [ref=e379]:
+                  - generic [ref=e381] [cursor=pointer]: 标的范围
+                  - generic [ref=e383] [cursor=pointer]: 已选(1)
+                - generic [ref=e385]:
+                  - generic [ref=e387]:
+                    - text:                 
+                    - generic [ref=e1170]:
+                      - generic [ref=e1171]:
+                        - generic "230003.IB" [ref=e1172]
+                        - generic "23附息国债03" [ref=e1173]
+                        - generic "记账式国债" [ref=e1174]
+                        - img [ref=e1175] [cursor=pointer]
+                      - generic [ref=e1177]:
+                        - generic "20230003.IB" [ref=e1178]
+                        - generic "个人大额存单2023年第1期3年" [ref=e1179]
+                        - generic "其它债券" [ref=e1180]
+                        - img [ref=e1181]
+                      - generic [ref=e1183]:
+                        - generic "031230003.IB" [ref=e1184]
+                        - generic "12新中泰PPN003" [ref=e1185]
+                        - generic "非公开定向债务融资工具(PPN)" [ref=e1186]
+                        - img [ref=e1187]
+                      - generic [ref=e1189]:
+                        - generic "100720230003.IB" [ref=e1190]
+                        - generic "剑川农商行2023年第1期个人大额存单1Y" [ref=e1191]
+                        - generic "其它债券" [ref=e1192]
+                        - img [ref=e1193]
+                      - generic [ref=e1195]:
+                        - generic "CD15220230003.IB" [ref=e1196]
+                        - generic "2023年第1期-3Y" [ref=e1197]
+                        - generic "其它债券" [ref=e1198]
+                        - img [ref=e1199]
+                      - generic [ref=e1201]:
+                        - generic "CD17220230003.IB" [ref=e1202]
+                        - generic "第2期大额存单18个月" [ref=e1203]
+                        - generic "其它债券" [ref=e1204]
+                        - img [ref=e1205]
+                      - generic [ref=e1207]:
+                        - generic "CD17820230003.IB" [ref=e1208]
+                        - generic "遂川农商银行2023年大额存单1年(第一期)" [ref=e1209]
+                        - generic "其它债券" [ref=e1210]
+                        - img [ref=e1211]
+                  - generic [ref=e404]:
+                    - generic [ref=e1380]:
+                      - table [ref=e1384]:
+                        - rowgroup [ref=e1390]:
+                          - row "证券代码 证券名称 操作" [ref=e1391]:
+                            - columnheader [ref=e1392]:
+                              - generic [ref=e1397] [cursor=pointer]:
+                                - checkbox [checked]
+                            - columnheader "证券代码" [ref=e1401]:
+                              - generic [ref=e1405]: 证券代码
+                            - columnheader "证券名称" [ref=e1407]:
+                              - generic [ref=e1411]: 证券名称
+                            - columnheader "操作" [ref=e1413]:
+                              - generic [ref=e1416]: 操作
+                      - table [ref=e1421]:
+                        - rowgroup [ref=e1427]:
+                          - row "230003.IB 23附息国债03 删除" [ref=e1428]:
+                            - cell [ref=e1429]:
+                              - generic [ref=e1433] [cursor=pointer]:
+                                - checkbox [checked]
+                            - cell "230003.IB" [ref=e1436]:
+                              - generic "230003.IB" [ref=e1439]
+                            - cell "23附息国债03" [ref=e1440]:
+                              - generic "23附息国债03" [ref=e1443]
+                            - cell "删除" [ref=e1444]:
+                              - img "删除" [ref=e1448] [cursor=pointer]
+                    - generic [ref=e1450]:
+                      - generic "长按并拖动可调整顺序" [ref=e1451]
+                      - generic [ref=e1452]:
+                        - text: 删除选中
+                        - separator [ref=e1453]
+                        - text: 清空
+              - generic [ref=e407] [cursor=pointer]:
+                - img [ref=e408]
+                - textbox: 230003.IB
+            - generic [ref=e414]:
+              - generic [ref=e415]:
+                - generic [ref=e418]:
+                  - generic [ref=e420] [cursor=pointer]: 指标选择
+                  - generic [ref=e422] [cursor=pointer]: 已选(0)
+                - generic [ref=e424]:
+                  - generic [ref=e426]:
+                    - text:   
+                    - generic [ref=e1213]:
+                      - generic [ref=e1214]:
+                        - generic "//债券全部指标/分析指标/风险收益指标" [ref=e1215]: 到期收益率
+                        - img [ref=e1216] [cursor=pointer]
+                      - generic [ref=e1218]:
+                        - generic "//债券全部指标/分析指标/风险收益指标" [ref=e1219]: 赎回收益率
+                        - img [ref=e1220] [cursor=pointer]
+                      - generic [ref=e1222]:
+                        - generic "//债券全部指标/分析指标/风险收益指标" [ref=e1223]: 回售收益率
+                        - img [ref=e1224] [cursor=pointer]
+                      - generic [ref=e1226]:
+                        - generic "//可转债全部指标/分析指标" [ref=e1227]: 当期收益率
+                        - img [ref=e1228] [cursor=pointer]
+                      - generic [ref=e1230]:
+                        - generic "//债券全部指标/发行资料/招投标发行结果" [ref=e1231]: 参考收益率
+                        - img [ref=e1232] [cursor=pointer]
+                      - generic [ref=e1234]:
+                        - generic "//债券全部指标/分析指标/中债资信估值" [ref=e1235]: 到期收益率
+                        - img [ref=e1236] [cursor=pointer]
+                      - generic [ref=e1238]:
+                        - generic "//债券全部指标/财务分析/保险业专项指标/保险公司专项指标" [ref=e1239]: 总投资收益率
+                        - img [ref=e1240] [cursor=pointer]
+                      - generic [ref=e1242]:
+                        - generic "//债券全部指标/财务分析/保险业专项指标/保险公司专项指标" [ref=e1243]: 净投资收益率
+                        - img [ref=e1244] [cursor=pointer]
+                      - generic [ref=e1246]:
+                        - generic "//可转债全部指标/分析指标" [ref=e1247]: 纯债到期收益率
+                        - img [ref=e1248] [cursor=pointer]
+                      - generic [ref=e1250]:
+                        - generic "//债券全部指标/财务分析/银行业专项指标/银行分析指标/效益性指标" [ref=e1251]: 生息资产收益率
+                        - img [ref=e1252] [cursor=pointer]
+                      - generic [ref=e1254]:
+                        - generic "//债券全部指标/分析指标/YY估值指标" [ref=e1255]: YY估价收益率
+                        - img [ref=e1256] [cursor=pointer]
+                      - generic [ref=e1258]:
+                        - generic "//债券全部指标/行情指标/柜台债行情" [ref=e1259]: 买入到期收益率
+                        - img [ref=e1260] [cursor=pointer]
+                      - generic [ref=e1262]:
+                        - generic "//债券全部指标/行情指标/柜台债行情" [ref=e1263]: 卖出到期收益率
+                        - img [ref=e1264] [cursor=pointer]
+                      - generic [ref=e1266]:
+                        - generic "//债券全部指标/财务分析/信托专项指标" [ref=e1267]: 信托资本收益率
+                        - img [ref=e1268] [cursor=pointer]
+                      - generic [ref=e1270]:
+                        - generic "//债券全部指标/财务分析/盈利能力" [ref=e1271]: 平均资产收益率
+                        - img [ref=e1272] [cursor=pointer]
+                      - generic [ref=e1274]:
+                        - generic "//债券全部指标/财务分析/盈利能力" [ref=e1275]: 年化净资产收益率
+                        - img [ref=e1276] [cursor=pointer]
+                      - generic [ref=e1278]:
+                        - generic "//债券全部指标/分析指标/中债估值指标" [ref=e1279]: 估价收益率(%)（中债）
+                        - img [ref=e1280] [cursor=pointer]
+                      - generic [ref=e1282]:
+                        - generic "//债券全部指标/分析指标/中债估值指标" [ref=e1283]: 点差收益率(%)（中债）
+                        - img [ref=e1284] [cursor=pointer]
+                      - generic [ref=e1286]:
+                        - generic "//债券全部指标/分析指标/中证估值指标" [ref=e1287]: 估价收益率(%)（中证）
+                        - img [ref=e1288] [cursor=pointer]
+                      - generic [ref=e1290]:
+                        - generic "//债券全部指标/分析指标/清算所估值指标" [ref=e1291]: 估价收益率(%)(清算所)
+                        - img [ref=e1292] [cursor=pointer]
+                      - generic [ref=e1294]:
+                        - generic "//债券全部指标/分析指标/IHS估值" [ref=e1295]: 到期收益率(海外债)
+                        - img [ref=e1296] [cursor=pointer]
+                      - generic [ref=e1298]:
+                        - generic "//债券全部指标/财务分析/保险业专项指标/保险公司专项指标" [ref=e1299]: 投资收益率-权益投资
+                        - img [ref=e1300] [cursor=pointer]
+                      - generic [ref=e1302]:
+                        - generic "//债券全部指标/财务分析/银行业专项指标/平均存贷款利率" [ref=e1303]: 贷款合计-平均收益率
+                        - img [ref=e1304] [cursor=pointer]
+                      - generic [ref=e1306]:
+                        - generic "//债券全部指标/财务分析/银行业专项指标/平均存贷款利率" [ref=e1307]: 金融投资-平均收益率
+                        - img [ref=e1308] [cursor=pointer]
+                      - generic [ref=e1310]:
+                        - generic "//债券全部指标/行情指标/银行间现券报价" [ref=e1311]: 报价买入收益率(最优)
+                        - img [ref=e1312] [cursor=pointer]
+                      - generic [ref=e1314]:
+                        - generic "//债券全部指标/行情指标/银行间现券报价" [ref=e1315]: 报价卖出收益率(最优)
+                        - img [ref=e1316] [cursor=pointer]
+                      - generic [ref=e1318]:
+                        - generic "//债券全部指标/财务分析/银行业专项指标/银行分析指标/效益性指标" [ref=e1319]: 计息负债收益率(计息负债成本率)
+                        - img [ref=e1320] [cursor=pointer]
+                      - generic [ref=e1322]:
+                        - generic "//债券全部指标/分析指标/CFETS估值指标" [ref=e1323]: 估价收益率(CFETS)
+                        - img [ref=e1324] [cursor=pointer]
+                      - generic [ref=e1326]:
+                        - generic "//债券全部指标/行情指标/上证固收平台行情" [ref=e1327]: 上证固收平台收盘收益率
+                        - img [ref=e1328] [cursor=pointer]
+                      - generic [ref=e1330]:
+                        - generic "//债券全部指标/分析指标/中债估值指标" [ref=e1331]: 加权平均结算收益率(%)（中债）
+                        - img [ref=e1332] [cursor=pointer]
+                      - generic [ref=e1334]:
+                        - generic "//债券全部指标/财务分析/保险业专项指标/保险公司专项指标" [ref=e1335]: 投资收益率-固定收益投资
+                        - img [ref=e1336] [cursor=pointer]
+                      - generic [ref=e1338]:
+                        - generic "//债券全部指标/分析指标/中证估值指标" [ref=e1339]: 可交换债估值收益率（中证）
+                        - img [ref=e1340] [cursor=pointer]
+                      - generic [ref=e1342]:
+                        - generic "//债券全部指标/财务分析/银行业专项指标/平均存贷款利率" [ref=e1343]: 生息资产合计-平均收益率
+                        - img [ref=e1344] [cursor=pointer]
+                      - generic [ref=e1346]:
+                        - generic "//债券全部指标/财务分析/银行业专项指标/平均存贷款利率" [ref=e1347]: 其他生息资产-平均收益率
+                        - img [ref=e1348] [cursor=pointer]
+                      - generic [ref=e1350]:
+                        - generic "//债券全部指标/行情指标/银行间现券报价" [ref=e1351]: 报价买入收益率(算数平均)
+                        - img [ref=e1352] [cursor=pointer]
+                      - generic [ref=e1354]:
+                        - generic "//债券全部指标/行情指标/银行间现券报价" [ref=e1355]: 报价卖出收益率(算数平均)
+                        - img [ref=e1356] [cursor=pointer]
+                      - generic [ref=e1358]:
+                        - generic "//债券全部指标/行情指标/银行间现券报价" [ref=e1359]: 双边报价买入收益率(最优)
+                        - img [ref=e1360] [cursor=pointer]
+                      - generic [ref=e1362]:
+                        - generic "//债券全部指标/行情指标/银行间现券报价" [ref=e1363]: 双边报价卖出收益率(最优)
+                        - img [ref=e1364] [cursor=pointer]
+                      - generic [ref=e1366]:
+                        - generic "//债券全部指标/财务分析/成长能力/相对N年增长率" [ref=e1367]: 净资产收益率(N年,增长率)
+                        - img [ref=e1368] [cursor=pointer]
+                      - generic [ref=e1370]:
+                        - generic "//债券全部指标/财务分析/银行业专项指标/平均存贷款利率" [ref=e1371]: 发放贷款及垫款-平均收益率
+                        - img [ref=e1372] [cursor=pointer]
+                  - generic [ref=e443]:
+                    - generic:
+                      - generic [ref=e444]: 暂无已选
+                      - generic [ref=e445]: 请先在指标选择添加
+              - generic [ref=e446] [cursor=pointer]:
+                - img [ref=e447]
+                - textbox: 收益率
+        - generic [ref=e451]:
+          - generic [ref=e453]:
+            - generic [ref=e454] [cursor=pointer]:
+              - img [ref=e455]
+              - generic [ref=e457]: 参数设置
+              - img "收起" [ref=e458]
+            - generic [ref=e460]:
+              - generic [ref=e461]:
+                - generic [ref=e462]: 日期切片方式
+                - generic [ref=e463]:
+                  - generic [ref=e464] [cursor=pointer]:
+                    - radio "默认序列" [checked]
+                    - generic [ref=e467]: 默认序列
+                  - generic [ref=e468] [cursor=pointer]:
+                    - radio "自定义序列"
+                    - generic [ref=e471]: 自定义序列
+              - generic [ref=e472]:
+                - generic [ref=e473]: 时间范围
+                - generic [ref=e474]:
+                  - textbox "开始日期" [ref=e476]: 2026-03-09
+                  - generic [ref=e477]: 至
+                  - textbox "结束日期" [ref=e479]: 2026-04-09
+                  - img [ref=e482]
+              - generic [ref=e486]:
+                - generic [ref=e487]: 非交易间隔处理
+                - generic [ref=e488] [cursor=pointer]:
+                  - textbox
+                  - generic [ref=e489]: 沿用之前数据
+                  - img [ref=e492]
+              - generic [ref=e494]:
+                - generic [ref=e495]: 时间周期
+                - generic [ref=e496] [cursor=pointer]:
+                  - textbox
+                  - generic [ref=e497]: 日
+                  - img [ref=e500]
+              - generic [ref=e502]:
+                - generic [ref=e503]: 日期类型
+                - generic [ref=e504] [cursor=pointer]:
+                  - textbox
+                  - generic [ref=e505]: 交易日
+                  - img [ref=e508]
+              - generic [ref=e510] [cursor=pointer]:
+                - checkbox "代码索引"
+                - generic [ref=e513]: 代码索引
+              - generic [ref=e514]:
+                - generic [ref=e515]: 输出格式
+                - generic [ref=e516] [cursor=pointer]:
+                  - textbox
+                  - generic [ref=e517]: dataframe
+                  - img [ref=e520]
+            - generic [ref=e522]:
+              - generic [ref=e523] [cursor=pointer]:
+                - textbox
+                - generic [ref=e524]: Python
+                - img [ref=e527]
+              - button "生成并取数" [ref=e529] [cursor=pointer]:
+                - img [ref=e530]
+                - generic [ref=e532]: 生成并取数
+                - separator [ref=e533]
+                - img [ref=e535]
+          - generic [ref=e537]:
+            - generic [ref=e539]:
+              - generic [ref=e540]:
+                - generic [ref=e541]: 命令结果
+                - generic [ref=e542]:
+                  - button "自建命令" [ref=e543] [cursor=pointer]:
+                    - img [ref=e544]
+                    - text: 自建命令
+                  - separator [ref=e546]
+                  - button "清空命令" [disabled] [ref=e547]:
+                    - img [ref=e548]
+                  - button "复制命令" [disabled] [ref=e550]:
+                    - img [ref=e551]
+              - generic [ref=e554]:
+                - generic [ref=e556]:
+                  - generic [ref=e559] [cursor=pointer]:
+                    - text: Sheet1
+                    - img [ref=e560]:
+                      - generic [ref=e561]: "0"
+                  - img [ref=e564] [cursor=pointer]
+                - generic [ref=e571]:
+                  - generic [ref=e572]: 暂无命令
+                  - generic [ref=e573]: 请选择标的范围和指标，并点击生成命令
+            - generic [ref=e577]:
+              - generic [ref=e578]:
+                - text: 数据结果
+                - generic [ref=e579]: （仅展示部分预览数据）
+                - button "切换中文全称" [ref=e581] [cursor=pointer]
+              - generic [ref=e583]:
+                - generic [ref=e584]: 暂无数据
+                - generic [ref=e585]: 请选择标的范围和指标，并点击生成命令并取数

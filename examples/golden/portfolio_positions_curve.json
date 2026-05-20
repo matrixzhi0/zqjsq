@@ -1,0 +1,49 @@
+{
+  "mode": "curve",
+  "trade_date": "2025-06-30",
+  "summary": {
+    "position_count": 2,
+    "total_face_amount": 1500000.0,
+    "total_clean_value": 1480024.818655,
+    "total_dirty_value": 1484136.462491,
+    "total_accrued_value": 4111.643836,
+    "total_dv01": 857.345269,
+    "total_convexity_value": 60646016.237342,
+    "weighted_convexity": 40.86283,
+    "weighted_modified_duration": 5.776728
+  },
+  "positions": [
+    {
+      "position_id": "P1",
+      "code": "809239.IB",
+      "face_amount": 1000000.0,
+      "clean_price": 98.76686,
+      "dirty_price": 98.990421,
+      "accrued_interest": 0.223562,
+      "ytm_pct": 1.892832,
+      "modified_duration": 6.403384,
+      "dv01": 0.063387,
+      "convexity": 48.622498,
+      "clean_value": 987668.595192,
+      "dirty_value": 989904.21163,
+      "dv01_value": 633.873727,
+      "valuation_spread_bp": 0.0
+    },
+    {
+      "position_id": "P2",
+      "code": "809236.IB",
+      "face_amount": 500000.0,
+      "clean_price": 98.471245,
+      "dirty_price": 98.84645,
+      "accrued_interest": 0.375205,
+      "ytm_pct": 1.988248,
+      "modified_duration": 4.52159,
+      "dv01": 0.044694,
+      "convexity": 25.320891,
+      "clean_value": 492356.223463,
+      "dirty_value": 494232.25086,
+      "dv01_value": 223.471542,
+      "valuation_spread_bp": 15.0
+    }
+  ]
+}

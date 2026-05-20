@@ -1,0 +1,8 @@
+{
+  "table": "wind_time_series_values",
+  "metadata_table": "wind_time_series_catalog",
+  "series_count": 75,
+  "mapped_count": 75,
+  "unmapped_count": 0,
+  "updated_at": "2026-04-09T13:23:57"
+}

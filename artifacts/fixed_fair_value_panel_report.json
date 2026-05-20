@@ -1,0 +1,16 @@
+{
+  "start_date": "2010-01-01",
+  "end_date": "2025-06-30",
+  "limit": null,
+  "output_csv": "outputs\\fixed_fair_value_panel.csv",
+  "summary": {
+    "row_count": 202500,
+    "bucket_counts": {
+      "treasury": 44947,
+      "local_gov": 140531,
+      "cdb": 17022
+    },
+    "min_trade_date": "2024-01-02",
+    "max_trade_date": "2025-06-30"
+  }
+}

@@ -1,0 +1,37 @@
+name: bond_master
+description: Static or quasi-static bond terms used to reconstruct cashflows and identify issuer buckets.
+source_tables:
+  - wind_bond_issue_primary
+primary_keys:
+  - windcode
+fields:
+  - name: windcode
+    type: string
+    required: true
+  - name: bondshortname
+    type: string
+    required: false
+  - name: issuername
+    type: string
+    required: false
+  - name: intereststartdate
+    type: date
+    required: false
+  - name: duedate
+    type: date
+    required: false
+  - name: bondterm
+    type: number
+    required: false
+  - name: payinterestnum
+    type: integer
+    required: false
+  - name: issueprice
+    type: number
+    required: false
+  - name: parvalue
+    type: number
+    required: false
+  - name: ratetype
+    type: string
+    required: false

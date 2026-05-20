@@ -1,0 +1,11 @@
+{
+  "source_csv": "outputs/fixed_fair_value_panel.csv",
+  "output_csv": "outputs/fixed_fair_value_panel_treasury_cdb.csv",
+  "row_count": 61969,
+  "bucket_counts": {
+    "treasury": 44947,
+    "cdb": 17022
+  },
+  "min_trade_date": "2024-01-02",
+  "max_trade_date": "2025-05-23"
+}

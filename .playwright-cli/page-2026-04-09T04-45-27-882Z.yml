@@ -1,0 +1,394 @@
+- generic [ref=e1]:
+  - generic [ref=e3]:
+    - generic [ref=e5]:
+      - img [ref=e6] [cursor=pointer]
+      - separator [ref=e8]
+      - generic [ref=e9]: 数据函数-日期序列
+      - img [ref=e10]
+      - img [ref=e12] [cursor=pointer]
+      - separator [ref=e14]
+      - img [ref=e15] [cursor=pointer]
+    - generic [ref=e17]:
+      - navigation [ref=e20]:
+        - generic [ref=e21]:
+          - generic [ref=e23] [cursor=pointer]:
+            - img [ref=e24]
+            - generic "账号详情" [ref=e26]
+          - generic [ref=e27]:
+            - generic [ref=e28] [cursor=pointer]:
+              - img [ref=e29]
+              - generic "数据函数" [ref=e31]
+              - img [ref=e32]
+            - generic "基础函数" [ref=e38] [cursor=pointer]
+            - generic "日期序列" [ref=e43] [cursor=pointer]
+            - generic "实时行情" [ref=e48] [cursor=pointer]
+            - generic "高频序列" [ref=e53] [cursor=pointer]
+            - generic "日内快照" [ref=e58] [cursor=pointer]
+            - generic "历史行情" [ref=e63] [cursor=pointer]
+            - generic "经济数据库(EDB)" [ref=e68] [cursor=pointer]
+            - generic [ref=e70] [cursor=pointer]:
+              - generic "专题报表" [ref=e73]
+              - img [ref=e74]
+          - generic [ref=e76]:
+            - generic [ref=e77] [cursor=pointer]:
+              - img [ref=e78]
+              - generic "特色数据" [ref=e80]
+              - img [ref=e81]
+            - generic "智能选股" [ref=e87] [cursor=pointer]
+            - generic "公告查询" [ref=e92] [cursor=pointer]
+            - generic "期股联动" [ref=e97] [cursor=pointer]
+          - generic [ref=e98]:
+            - generic [ref=e99] [cursor=pointer]:
+              - img [ref=e100]
+              - generic "查询函数" [ref=e102]
+              - img [ref=e103]
+            - generic "日期查询" [ref=e109] [cursor=pointer]
+            - generic "日期偏移" [ref=e114] [cursor=pointer]
+          - generic [ref=e115]:
+            - generic [ref=e116] [cursor=pointer]:
+              - img [ref=e117]
+              - generic "增值付费功能" [ref=e119]
+              - img [ref=e120]
+            - generic "债券中介报价" [ref=e126] [cursor=pointer]
+            - generic "基金实时估值(日)" [ref=e131] [cursor=pointer]
+            - generic "基金实时估值(分钟)" [ref=e136] [cursor=pointer]
+      - main [ref=e138]:
+        - generic [ref=e360]:
+          - generic [ref=e363]:
+            - generic [ref=e364]:
+              - generic [ref=e365]: 选择类型
+              - generic [ref=e366] [cursor=pointer]:
+                - textbox [active]
+                - generic [ref=e367]: 股票
+                - img [ref=e370]
+            - generic [ref=e372]:
+              - generic [ref=e375]:
+                - generic [ref=e376]:
+                  - generic [ref=e379]:
+                    - generic [ref=e381] [cursor=pointer]: 标的范围
+                    - generic [ref=e383] [cursor=pointer]: 已选(0)
+                  - generic [ref=e385]:
+                    - table [ref=e587]:
+                      - rowgroup [ref=e590]:
+                        - row " 股票市场类" [ref=e591]:
+                          - cell " 股票市场类" [ref=e592]:
+                            - generic "股票市场类" [ref=e593]:
+                              - generic [ref=e595]:
+                                - generic [ref=e597] [cursor=pointer]: 
+                                - generic "股票市场类" [ref=e600]
+                        - row " 科创板类" [ref=e601]:
+                          - cell " 科创板类" [ref=e602]:
+                            - generic "科创板类" [ref=e603]:
+                              - generic [ref=e605]:
+                                - generic [ref=e607] [cursor=pointer]: 
+                                - generic "科创板类" [ref=e610]
+                        - row " 新证监会行业类" [ref=e611]:
+                          - cell " 新证监会行业类" [ref=e612]:
+                            - generic "新证监会行业类" [ref=e613]:
+                              - generic [ref=e615]:
+                                - generic [ref=e617] [cursor=pointer]: 
+                                - generic "新证监会行业类" [ref=e620]
+                        - row " 证监会行业类" [ref=e621]:
+                          - cell " 证监会行业类" [ref=e622]:
+                            - generic "证监会行业类" [ref=e623]:
+                              - generic [ref=e625]:
+                                - generic [ref=e627] [cursor=pointer]: 
+                                - generic "证监会行业类" [ref=e630]
+                        - row " 证监会辖区类" [ref=e631]:
+                          - cell " 证监会辖区类" [ref=e632]:
+                            - generic "证监会辖区类" [ref=e633]:
+                              - generic [ref=e635]:
+                                - generic [ref=e637] [cursor=pointer]: 
+                                - generic "证监会辖区类" [ref=e640]
+                        - row " 同花顺A股全球行业类" [ref=e641]:
+                          - cell " 同花顺A股全球行业类" [ref=e642]:
+                            - generic "同花顺A股全球行业类" [ref=e643]:
+                              - generic [ref=e645]:
+                                - generic [ref=e647] [cursor=pointer]: 
+                                - generic "同花顺A股全球行业类" [ref=e650]
+                        - row " 国民经济行业类" [ref=e651]:
+                          - cell " 国民经济行业类" [ref=e652]:
+                            - generic "国民经济行业类" [ref=e653]:
+                              - generic [ref=e655]:
+                                - generic [ref=e657] [cursor=pointer]: 
+                                - generic "国民经济行业类" [ref=e660]
+                        - row " 中国上市公司协会行业分类" [ref=e661]:
+                          - cell " 中国上市公司协会行业分类" [ref=e662]:
+                            - generic "中国上市公司协会行业分类" [ref=e663]:
+                              - generic [ref=e665]:
+                                - generic [ref=e667] [cursor=pointer]: 
+                                - generic "中国上市公司协会行业分类" [ref=e670]
+                        - row " 高新园区" [ref=e671]:
+                          - cell " 高新园区" [ref=e672]:
+                            - generic "高新园区" [ref=e673]:
+                              - generic [ref=e675]:
+                                - generic [ref=e677] [cursor=pointer]: 
+                                - generic "高新园区" [ref=e680]
+                        - row " 地域类" [ref=e681]:
+                          - cell " 地域类" [ref=e682]:
+                            - generic "地域类" [ref=e683]:
+                              - generic [ref=e685]:
+                                - generic [ref=e687] [cursor=pointer]: 
+                                - generic "地域类" [ref=e690]
+                        - row " 同花顺地域类" [ref=e691]:
+                          - cell " 同花顺地域类" [ref=e692]:
+                            - generic "同花顺地域类" [ref=e693]:
+                              - generic [ref=e695]:
+                                - generic [ref=e697] [cursor=pointer]: 
+                                - generic "同花顺地域类" [ref=e700]
+                        - row " 申银万国行业类" [ref=e701]:
+                          - cell " 申银万国行业类" [ref=e702]:
+                            - generic "申银万国行业类" [ref=e703]:
+                              - generic [ref=e705]:
+                                - generic [ref=e707] [cursor=pointer]: 
+                                - generic "申银万国行业类" [ref=e710]
+                        - row " 申银万国行业类(2014)" [ref=e711]:
+                          - cell " 申银万国行业类(2014)" [ref=e712]:
+                            - generic "申银万国行业类(2014)" [ref=e713]:
+                              - generic [ref=e715]:
+                                - generic [ref=e717] [cursor=pointer]: 
+                                - generic "申银万国行业类(2014)" [ref=e720]
+                        - row " 中信行业分类" [ref=e721]:
+                          - cell " 中信行业分类" [ref=e722]:
+                            - generic "中信行业分类" [ref=e723]:
+                              - generic [ref=e725]:
+                                - generic [ref=e727] [cursor=pointer]: 
+                                - generic "中信行业分类" [ref=e730]
+                        - row " 中证行业分类" [ref=e731]:
+                          - cell " 中证行业分类" [ref=e732]:
+                            - generic "中证行业分类" [ref=e733]:
+                              - generic [ref=e735]:
+                                - generic [ref=e737] [cursor=pointer]: 
+                                - generic "中证行业分类" [ref=e740]
+                        - row " 长江行业分类" [ref=e741]:
+                          - cell " 长江行业分类" [ref=e742]:
+                            - generic "长江行业分类" [ref=e743]:
+                              - generic [ref=e745]:
+                                - generic [ref=e747] [cursor=pointer]: 
+                                - generic "长江行业分类" [ref=e750]
+                        - row " 同花顺行业类" [ref=e751]:
+                          - cell " 同花顺行业类" [ref=e752]:
+                            - generic "同花顺行业类" [ref=e753]:
+                              - generic [ref=e755]:
+                                - generic [ref=e757] [cursor=pointer]: 
+                                - generic "同花顺行业类" [ref=e760]
+                    - generic [ref=e404]:
+                      - generic:
+                        - generic [ref=e405]: 暂无已选
+                        - generic [ref=e406]: 请先在标的范围添加
+                - generic [ref=e407] [cursor=pointer]:
+                  - img [ref=e408]
+                  - textbox
+              - generic [ref=e414]:
+                - generic [ref=e415]:
+                  - generic [ref=e418]:
+                    - generic [ref=e420] [cursor=pointer]: 指标选择
+                    - generic [ref=e422] [cursor=pointer]: 已选(0)
+                  - generic [ref=e424]:
+                    - table [ref=e766]:
+                      - rowgroup [ref=e769]:
+                        - row " 股票全部指标" [ref=e770]:
+                          - cell " 股票全部指标" [ref=e771]:
+                            - generic [ref=e774]:
+                              - generic [ref=e776] [cursor=pointer]: 
+                              - generic "股票全部指标" [ref=e779]
+                        - row " 基本资料" [ref=e780]:
+                          - cell " 基本资料" [ref=e781]:
+                            - generic [ref=e784]:
+                              - generic [ref=e786] [cursor=pointer]: 
+                              - generic "基本资料" [ref=e789]
+                        - row " 股本结构" [ref=e790]:
+                          - cell " 股本结构" [ref=e791]:
+                            - generic [ref=e794]:
+                              - generic [ref=e796] [cursor=pointer]: 
+                              - generic "股本结构" [ref=e799]
+                        - row " 股东结构" [ref=e800]:
+                          - cell " 股东结构" [ref=e801]:
+                            - generic [ref=e804]:
+                              - generic [ref=e806] [cursor=pointer]: 
+                              - generic "股东结构" [ref=e809]
+                        - row " 财务报表(新准则)" [ref=e810]:
+                          - cell " 财务报表(新准则)" [ref=e811]:
+                            - generic [ref=e814]:
+                              - generic [ref=e816] [cursor=pointer]: 
+                              - generic "财务报表(新准则)" [ref=e819]
+                        - row " 财务报表(旧报表,截至2006年)" [ref=e820]:
+                          - cell " 财务报表(旧报表,截至2006年)" [ref=e821]:
+                            - generic [ref=e824]:
+                              - generic [ref=e826] [cursor=pointer]: 
+                              - generic "财务报表(旧报表,截至2006年)" [ref=e829]
+                        - row " 报表附注" [ref=e830]:
+                          - cell " 报表附注" [ref=e831]:
+                            - generic [ref=e834]:
+                              - generic [ref=e836] [cursor=pointer]: 
+                              - generic "报表附注" [ref=e839]
+                        - row " 财务分析" [ref=e840]:
+                          - cell " 财务分析" [ref=e841]:
+                            - generic [ref=e844]:
+                              - generic [ref=e846] [cursor=pointer]: 
+                              - generic "财务分析" [ref=e849]
+                        - row " 盈利预测" [ref=e850]:
+                          - cell " 盈利预测" [ref=e851]:
+                            - generic [ref=e854]:
+                              - generic [ref=e856] [cursor=pointer]: 
+                              - generic "盈利预测" [ref=e859]
+                        - row " 估值指标" [ref=e860]:
+                          - cell " 估值指标" [ref=e861]:
+                            - generic [ref=e864]:
+                              - generic [ref=e866] [cursor=pointer]: 
+                              - generic "估值指标" [ref=e869]
+                        - row " 风险分析" [ref=e870]:
+                          - cell " 风险分析" [ref=e871]:
+                            - generic [ref=e874]:
+                              - generic [ref=e876] [cursor=pointer]: 
+                              - generic "风险分析" [ref=e879]
+                        - row " 分红指标" [ref=e880]:
+                          - cell " 分红指标" [ref=e881]:
+                            - generic [ref=e884]:
+                              - generic [ref=e886] [cursor=pointer]: 
+                              - generic "分红指标" [ref=e889]
+                        - row " 行情指标" [ref=e890]:
+                          - cell " 行情指标" [ref=e891]:
+                            - generic [ref=e894]:
+                              - generic [ref=e896] [cursor=pointer]: 
+                              - generic "行情指标" [ref=e899]
+                        - row " 技术形态" [ref=e900]:
+                          - cell " 技术形态" [ref=e901]:
+                            - generic [ref=e904]:
+                              - generic [ref=e906] [cursor=pointer]: 
+                              - generic "技术形态" [ref=e909]
+                        - row " 技术指标" [ref=e910]:
+                          - cell " 技术指标" [ref=e911]:
+                            - generic [ref=e914]:
+                              - generic [ref=e916] [cursor=pointer]: 
+                              - generic "技术指标" [ref=e919]
+                        - row " ESG" [ref=e920]:
+                          - cell " ESG" [ref=e921]:
+                            - generic [ref=e924]:
+                              - generic [ref=e926] [cursor=pointer]: 
+                              - generic "ESG" [ref=e929]
+                    - generic [ref=e443]:
+                      - generic:
+                        - generic [ref=e444]: 暂无已选
+                        - generic [ref=e445]: 请先在指标选择添加
+                - generic [ref=e446] [cursor=pointer]:
+                  - img [ref=e447]
+                  - textbox
+          - generic [ref=e451]:
+            - generic [ref=e453]:
+              - generic [ref=e454] [cursor=pointer]:
+                - img [ref=e455]
+                - generic [ref=e457]: 参数设置
+                - img "收起" [ref=e458]
+              - generic [ref=e460]:
+                - generic [ref=e461]:
+                  - generic [ref=e462]: 日期切片方式
+                  - generic [ref=e463]:
+                    - generic [ref=e464] [cursor=pointer]:
+                      - radio "默认序列" [checked]
+                      - generic [ref=e467]: 默认序列
+                    - generic [ref=e468] [cursor=pointer]:
+                      - radio "自定义序列"
+                      - generic [ref=e471]: 自定义序列
+                - generic [ref=e472]:
+                  - generic [ref=e473]: 时间范围
+                  - generic [ref=e474]:
+                    - textbox "开始日期" [ref=e476]: 2026-03-09
+                    - generic [ref=e477]: 至
+                    - textbox "结束日期" [ref=e479]: 2026-04-09
+                    - img [ref=e482]
+                - generic [ref=e486]:
+                  - generic [ref=e487]: 非交易间隔处理
+                  - generic [ref=e488] [cursor=pointer]:
+                    - textbox
+                    - generic [ref=e489]: 沿用之前数据
+                    - img [ref=e492]
+                - generic [ref=e494]:
+                  - generic [ref=e495]: 时间周期
+                  - generic [ref=e496] [cursor=pointer]:
+                    - textbox
+                    - generic [ref=e497]: 日
+                    - img [ref=e500]
+                - generic [ref=e502]:
+                  - generic [ref=e503]: 日期类型
+                  - generic [ref=e504] [cursor=pointer]:
+                    - textbox
+                    - generic [ref=e505]: 交易日
+                    - img [ref=e508]
+                - generic [ref=e510] [cursor=pointer]:
+                  - checkbox "代码索引"
+                  - generic [ref=e513]: 代码索引
+                - generic [ref=e514]:
+                  - generic [ref=e515]: 输出格式
+                  - generic [ref=e516] [cursor=pointer]:
+                    - textbox
+                    - generic [ref=e517]: dataframe
+                    - img [ref=e520]
+              - generic [ref=e522]:
+                - generic [ref=e523] [cursor=pointer]:
+                  - textbox
+                  - generic [ref=e524]: Python
+                  - img [ref=e527]
+                - button "生成并取数" [ref=e529] [cursor=pointer]:
+                  - img [ref=e530]
+                  - generic [ref=e532]: 生成并取数
+                  - separator [ref=e533]
+                  - img [ref=e535]
+            - generic [ref=e537]:
+              - generic [ref=e539]:
+                - generic [ref=e540]:
+                  - generic [ref=e541]: 命令结果
+                  - generic [ref=e542]:
+                    - button "自建命令" [ref=e543] [cursor=pointer]:
+                      - img [ref=e544]
+                      - text: 自建命令
+                    - separator [ref=e546]
+                    - button "清空命令" [disabled] [ref=e547]:
+                      - img [ref=e548]
+                    - button "复制命令" [disabled] [ref=e550]:
+                      - img [ref=e551]
+                - generic [ref=e554]:
+                  - generic [ref=e556]:
+                    - generic [ref=e559] [cursor=pointer]:
+                      - text: Sheet1
+                      - img [ref=e560]:
+                        - generic [ref=e561]: "0"
+                    - img [ref=e564] [cursor=pointer]
+                  - generic [ref=e571]:
+                    - generic [ref=e572]: 暂无命令
+                    - generic [ref=e573]: 请选择标的范围和指标，并点击生成命令
+              - generic [ref=e577]:
+                - generic [ref=e578]:
+                  - text: 数据结果
+                  - generic [ref=e579]: （仅展示部分预览数据）
+                  - button "切换中文全称" [ref=e581] [cursor=pointer]
+                - generic [ref=e583]:
+                  - generic [ref=e584]: 暂无数据
+                  - generic [ref=e585]: 请选择标的范围和指标，并点击生成命令并取数
+  - list [ref=e940]:
+    - listitem [ref=e941] [cursor=pointer]:
+      - generic [ref=e942]: 股票
+    - listitem [ref=e943] [cursor=pointer]:
+      - generic [ref=e944]: 全球股票
+    - listitem [ref=e945] [cursor=pointer]:
+      - generic [ref=e946]: 债券
+    - listitem [ref=e947] [cursor=pointer]:
+      - generic [ref=e948]: 指数
+    - listitem [ref=e949] [cursor=pointer]:
+      - generic [ref=e950]: 基金理财
+    - listitem [ref=e951] [cursor=pointer]:
+      - generic [ref=e952]: 外汇
+    - listitem [ref=e953] [cursor=pointer]:
+      - generic [ref=e954]: 期货
+    - listitem [ref=e955] [cursor=pointer]:
+      - generic [ref=e956]: 现货
+    - listitem [ref=e957] [cursor=pointer]:
+      - generic [ref=e958]: 期权
+    - listitem [ref=e959] [cursor=pointer]:
+      - generic [ref=e960]: 企业
+    - listitem [ref=e961] [cursor=pointer]:
+      - generic [ref=e962]: 沪深板块指标
+    - listitem [ref=e963] [cursor=pointer]:
+      - generic [ref=e964]: 美股板块指标
+    - listitem [ref=e965] [cursor=pointer]:
+      - generic [ref=e966]: 港股板块指标

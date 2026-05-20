@@ -1,0 +1,37 @@
+{
+  "sample_terms": {
+    "code": "1905238.IB",
+    "name": "19深圳债20",
+    "issue_date": "2019-06-17",
+    "maturity_date": "2024-06-17",
+    "coupon_rate_pct": 3.34,
+    "coupon_frequency": 1,
+    "inferred_original_tenor_years": 5.0,
+    "frequency_fit_error": 0.0,
+    "issue_code": "1905238.IB",
+    "source_table": "wind_local_gov_bond_cashflow"
+  },
+  "ciop_reference": {
+    "trade_date": "2024-01-18",
+    "yield_pct": 2.0755,
+    "net_price": 33.4873,
+    "modified_duration": 0.4102,
+    "convexity": 0.3365,
+    "vobp": 0.0014
+  },
+  "calculator_output": {
+    "clean_price": 33.489679,
+    "dirty_price": 34.140391,
+    "accrued_interest": 0.650712,
+    "ytm_pct": 2.0755,
+    "modified_duration": 0.406856,
+    "dv01": 0.001389,
+    "convexity": 0.564116
+  },
+  "diff_vs_ciop": {
+    "clean_price": 0.002379,
+    "modified_duration": -0.003344,
+    "convexity": 0.227616,
+    "dv01_minus_vobp": -1.1e-05
+  }
+}

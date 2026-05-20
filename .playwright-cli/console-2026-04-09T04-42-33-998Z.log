@@ -1,0 +1,10 @@
+[     373ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ https://quantapi.10jqka.com.cn/quantapigw/ds_service_basic/publics/client_tools/get_email:0
+[     374ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ https://quantapi.10jqka.com.cn/quantapigw/xlsslug_bff/config/get_api_function_tree:0
+[     375ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ https://quantapi.10jqka.com.cn/quantapigw/ds_service_basic/publics/client_tools/get_web_user_info:0
+[     381ms] be
+[     381ms] be
+[   43648ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ https://upass.10jqka.com.cn/login?act=loginByIframe&view=bilingual&isIframe=1&auto=0&main=9&detail=0&pannel=1&source=ifind_quantapi&lang=cn&redir=%2F%2Fquantapi.10jqka.com.cn%2Fquantapi_upass%2Fapi%2Fapi_web_verify:0
+[   43816ms] [LOG] JQMIGRATE: Migrate is installed, version 3.5.0 @ https://upass.10jqka.com.cn/asset/common/js/jquery.3.5.0.all-1.js:3
+[   44205ms] [VERBOSE] [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o @ https://upass.10jqka.com.cn/login?act=loginByIframe&view=bilingual&isIframe=1&auto=0&main=9&detail=0&pannel=1&source=ifind_quantapi&lang=cn&redir=%2F%2Fquantapi.10jqka.com.cn%2Fquantapi_upass%2Fapi%2Fapi_web_verify:0
+[   44709ms] [LOG] 指纹信息签发成功 @ https://upass.10jqka.com.cn/asset/common/static/hawkeye.min.js?t=20230407:1
+[   44752ms] [LOG] 指纹信息cookie签发 {errorcode: 0, errormsg: 查询成功} @ https://upass.10jqka.com.cn/asset/common/static/hawkeye.min.js?t=20230407:1

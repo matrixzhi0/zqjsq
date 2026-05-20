@@ -1,0 +1,272 @@
+[  708520ms] [TIMEEND] 完成注册: 0.429931640625 ms @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[  708620ms] [LOG] isAiDisabled false false @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.6d65c84f.js:0
+[  708670ms] [LOG] mounted @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.6d65c84f.js:0
+[  708672ms] [LOG] mounted @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.6d65c84f.js:0
+[  708753ms] [LOG] isAiAvailable false true @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.6d65c84f.js:0
+[  708860ms] [LOG] load 检测正常，页面非白屏 @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[  721845ms] [LOG] Report successfully @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[  721997ms] [TIMEEND] 完成注册: 0.14794921875 ms @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[  722054ms] [LOG] isAiDisabled false false @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.6d65c84f.js:0
+[  722076ms] [LOG] mounted @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.6d65c84f.js:0
+[  722077ms] [LOG] mounted @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.6d65c84f.js:0
+[  722156ms] [LOG] isAiAvailable false true @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.6d65c84f.js:0
+[  722256ms] [LOG] load 检测正常，页面非白屏 @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[  722876ms] [LOG] Report successfully @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[  722888ms] [TIMEEND] 完成注册: 0.0869140625 ms @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[  722918ms] [LOG] isAiDisabled false false @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.6d65c84f.js:0
+[  722940ms] [LOG] mounted @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.6d65c84f.js:0
+[  722941ms] [LOG] mounted @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.6d65c84f.js:0
+[  723009ms] [LOG] isAiAvailable false true @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.6d65c84f.js:0
+[  723104ms] [LOG] load 检测正常，页面非白屏 @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[  728888ms] [TIMEEND] 完成注册: 0.073974609375 ms @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[  728911ms] [LOG] isAiDisabled false false @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.6d65c84f.js:0
+[  728934ms] [LOG] mounted @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.6d65c84f.js:0
+[  728934ms] [LOG] mounted @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.6d65c84f.js:0
+[  729010ms] [LOG] isAiAvailable false true @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.6d65c84f.js:0
+[  729111ms] [LOG] load 检测正常，页面非白屏 @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[  733251ms] [LOG] isAiDisabled false false @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.6d65c84f.js:0
+[  733329ms] [LOG] mounted @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.6d65c84f.js:0
+[  741931ms] [LOG] isAiDisabled false false @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.6d65c84f.js:0
+[  741956ms] [LOG] mounted @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.6d65c84f.js:0
+[  745531ms] [LOG] isAiDisabled false false @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.6d65c84f.js:0
+[  745565ms] [LOG] mounted @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.6d65c84f.js:0
+[  750786ms] [TIMEEND] 完成注册: 0.1669921875 ms @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[  750836ms] [LOG] isAiDisabled false false @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.6d65c84f.js:0
+[  750855ms] [LOG] mounted @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.6d65c84f.js:0
+[  750955ms] [LOG] isAiAvailable false true @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.6d65c84f.js:0
+[  751037ms] [LOG] load 检测正常，页面非白屏 @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[  757007ms] [LOG] Report successfully @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[ 1050919ms] [LOG] Report successfully @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[26547937ms] [LOG] isAiDisabled false false @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.6d65c84f.js:0
+[26548177ms] [LOG] mounted @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.6d65c84f.js:0
+[26568093ms] [TIMEEND] 完成注册: 0.14599609375 ms @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[26568144ms] [LOG] isAiDisabled false false @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.6d65c84f.js:0
+[26568174ms] [LOG] mounted @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.6d65c84f.js:0
+[26568175ms] [LOG] mounted @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.6d65c84f.js:0
+[26568342ms] [LOG] isAiAvailable false true @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.6d65c84f.js:0
+[26568429ms] [LOG] load 检测正常，页面非白屏 @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[26574424ms] [LOG] Report successfully @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[26579624ms] [LOG] isAiDisabled false false @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.6d65c84f.js:0
+[26579699ms] [LOG] mounted @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.6d65c84f.js:0
+[26868187ms] [LOG] Report successfully @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[30800334ms] [LOG] receive iframe message: {type: generateClientCmd, value: Array(6)} @ https://s.thsi.cn/cd/ifind-java-ds-bff-web-container/super-command-web/assets/index-BAYqFyHp.js:51
+[160801952ms] [TIMEEND] 完成注册: 0.364990234375 ms @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[160802095ms] [LOG] isAiDisabled false false @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[160802123ms] [LOG] mounted @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[160802268ms] [LOG] isAiAvailable false true @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[160802362ms] [LOG] load 检测正常，页面非白屏 @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[160803803ms] [TIMEEND] 完成注册: 0.15185546875 ms @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[160803879ms] [LOG] isAiDisabled false false @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[160803896ms] [LOG] mounted @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[160803979ms] [LOG] isAiAvailable false true @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[160804035ms] [LOG] load 检测正常，页面非白屏 @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[160804819ms] [LOG] Report successfully @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[160804849ms] [TIMEEND] 完成注册: 0.14013671875 ms @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[160804906ms] [LOG] isAiDisabled false false @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[160804927ms] [LOG] mounted @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[160804928ms] [LOG] mounted @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[160805000ms] [LOG] isAiAvailable false true @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[160805025ms] [LOG] [Object, Object, Object, Object, Object] @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/B0009.dcbe8e49.js:0
+[160805101ms] [LOG] load 检测正常，页面非白屏 @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[160806916ms] [LOG] Report successfully @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[160806948ms] [TIMEEND] 完成注册: 0.075927734375 ms @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[160806984ms] [LOG] isAiDisabled false false @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[160807000ms] [LOG] mounted @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[160807071ms] [LOG] isAiAvailable false true @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[160807294ms] [LOG] load 检测正常，页面非白屏 @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[160807771ms] [LOG] Report successfully @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[160807817ms] [TIMEEND] 完成注册: 0.0810546875 ms @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[160807856ms] [LOG] isAiDisabled false false @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[160807877ms] [LOG] mounted @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[160807878ms] [LOG] mounted @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[160807941ms] [LOG] isAiAvailable false true @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[160808035ms] [LOG] load 检测正常，页面非白屏 @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[160808684ms] [LOG] Report successfully @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[160808718ms] [TIMEEND] 完成注册: 0.1279296875 ms @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[160808747ms] [LOG] isAiDisabled false false @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[160808774ms] [LOG] mounted @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[160808776ms] [LOG] mounted @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[160808776ms] [LOG] mounted @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[160808776ms] [LOG] mounted @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[160808838ms] [LOG] isAiAvailable false true @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[160808932ms] [LOG] load 检测正常，页面非白屏 @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[160809480ms] [LOG] Report successfully @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[160809516ms] [TIMEEND] 完成注册: 0.076904296875 ms @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[160809558ms] [LOG] isAiDisabled false false @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[160809579ms] [LOG] mounted @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[160809580ms] [LOG] mounted @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[160809642ms] [LOG] isAiAvailable false true @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[160809740ms] [LOG] load 检测正常，页面非白屏 @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[160815679ms] [LOG] Report successfully @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[172595641ms] [TIMEEND] 完成注册: 0.4169921875 ms @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[172595735ms] [LOG] isAiDisabled false false @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[172595770ms] [LOG] mounted @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[172595771ms] [LOG] mounted @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[172595877ms] [LOG] isAiAvailable false true @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[172595979ms] [LOG] load 检测正常，页面非白屏 @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[172601967ms] [LOG] Report successfully @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[172693559ms] [LOG] isAiDisabled false false @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[172693692ms] [LOG] mounted @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[172695614ms] [LOG] Report successfully @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[172695641ms] [TIMEEND] 完成注册: 0.365966796875 ms @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[172695784ms] [LOG] isAiDisabled false false @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[172695811ms] [LOG] mounted @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[172695812ms] [LOG] mounted @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[172695941ms] [LOG] isAiAvailable false true @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[172695982ms] [LOG] load 检测正常，页面非白屏 @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[172696543ms] [LOG] Report successfully @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[172696578ms] [TIMEEND] 完成注册: 0.14404296875 ms @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[172696607ms] [LOG] isAiDisabled false false @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[172696632ms] [LOG] mounted @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[172696633ms] [LOG] mounted @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[172696736ms] [LOG] isAiAvailable false true @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[172696807ms] [LOG] load 检测正常，页面非白屏 @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[172697540ms] [LOG] Report successfully @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[172697575ms] [TIMEEND] 完成注册: 0.092041015625 ms @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[172697601ms] [LOG] isAiDisabled false false @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[172697627ms] [LOG] mounted @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[172697628ms] [LOG] mounted @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[172697628ms] [LOG] mounted @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[172697629ms] [LOG] mounted @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[172697696ms] [LOG] isAiAvailable false true @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[172697800ms] [LOG] load 检测正常，页面非白屏 @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[172698233ms] [LOG] Report successfully @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[172698282ms] [TIMEEND] 完成注册: 0.090087890625 ms @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[172698311ms] [LOG] isAiDisabled false false @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[172698339ms] [LOG] mounted @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[172698340ms] [LOG] mounted @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[172698414ms] [LOG] isAiAvailable false true @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[172698507ms] [LOG] load 检测正常，页面非白屏 @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[172699062ms] [LOG] Report successfully @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[172699105ms] [TIMEEND] 完成注册: 0.0849609375 ms @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[172699132ms] [LOG] isAiDisabled false false @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[172699150ms] [LOG] mounted @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[172699217ms] [LOG] isAiAvailable false true @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[172699309ms] [LOG] load 检测正常，页面非白屏 @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[172699888ms] [LOG] Report successfully @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[172699918ms] [TIMEEND] 完成注册: 0.078125 ms @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[172699943ms] [LOG] isAiDisabled false false @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[172699966ms] [LOG] mounted @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[172699967ms] [LOG] mounted @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[172700038ms] [LOG] isAiAvailable false true @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[172700066ms] [LOG] [Object, Object, Object, Object, Object] @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/B0009.dcbe8e49.js:0
+[172700134ms] [LOG] load 检测正常，页面非白屏 @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[172700705ms] [LOG] Report successfully @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[172700749ms] [TIMEEND] 完成注册: 0.0830078125 ms @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[172700777ms] [LOG] isAiDisabled false false @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[172700795ms] [LOG] mounted @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[172700862ms] [LOG] isAiAvailable false true @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[172700943ms] [LOG] load 检测正常，页面非白屏 @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[172701350ms] [LOG] Report successfully @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[172701393ms] [TIMEEND] 完成注册: 0.0830078125 ms @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[172701421ms] [LOG] isAiDisabled false false @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[172701438ms] [LOG] mounted @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[172701517ms] [LOG] isAiAvailable false true @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[172701567ms] [LOG] load 检测正常，页面非白屏 @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[172702266ms] [LOG] Report successfully @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[172702308ms] [TIMEEND] 完成注册: 0.074951171875 ms @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[172702347ms] [LOG] isAiDisabled false false @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[172702367ms] [LOG] mounted @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[172702434ms] [LOG] isAiAvailable false true @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[172702526ms] [LOG] load 检测正常，页面非白屏 @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[172703395ms] [LOG] Report successfully @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[172703426ms] [TIMEEND] 完成注册: 0.075927734375 ms @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[172703462ms] [LOG] isAiDisabled false false @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[172703543ms] [LOG] mounted @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[172703583ms] [LOG] isAiAvailable false true @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[172703688ms] [LOG] load 检测正常，页面非白屏 @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[172712919ms] [LOG] Report successfully @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[172712956ms] [TIMEEND] 完成注册: 0.117919921875 ms @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[172713018ms] [LOG] isAiDisabled false false @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[172713047ms] [LOG] mounted @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[172713048ms] [LOG] mounted @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[172713151ms] [LOG] isAiAvailable false true @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[172713227ms] [LOG] load 检测正常，页面非白屏 @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[172713661ms] [LOG] Report successfully @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[172713700ms] [TIMEEND] 完成注册: 0.135986328125 ms @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[172713729ms] [LOG] isAiDisabled false false @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[172713756ms] [LOG] mounted @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[172713757ms] [LOG] mounted @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[172713824ms] [LOG] isAiAvailable false true @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[172713923ms] [LOG] load 检测正常，页面非白屏 @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[172714450ms] [LOG] Report successfully @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[172714492ms] [TIMEEND] 完成注册: 0.087158203125 ms @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[172714522ms] [LOG] isAiDisabled false false @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[172714544ms] [LOG] mounted @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[172714545ms] [LOG] mounted @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[172714625ms] [LOG] isAiAvailable false true @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[172714713ms] [LOG] load 检测正常，页面非白屏 @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[172715369ms] [LOG] Report successfully @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[172715412ms] [TIMEEND] 完成注册: 0.072021484375 ms @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[172715434ms] [LOG] isAiDisabled false false @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[172715458ms] [LOG] mounted @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[172715459ms] [LOG] mounted @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[172715460ms] [LOG] mounted @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[172715460ms] [LOG] mounted @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[172715523ms] [LOG] isAiAvailable false true @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[172715617ms] [LOG] load 检测正常，页面非白屏 @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[172716574ms] [LOG] Report successfully @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[172716614ms] [TIMEEND] 完成注册: 0.085205078125 ms @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[172716637ms] [LOG] isAiDisabled false false @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[172716659ms] [LOG] mounted @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[172716660ms] [LOG] mounted @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[172716754ms] [LOG] isAiAvailable false true @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[172716840ms] [LOG] load 检测正常，页面非白屏 @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[172717811ms] [LOG] Report successfully @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[172717845ms] [TIMEEND] 完成注册: 0.075927734375 ms @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[172717873ms] [LOG] isAiDisabled false false @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[172717893ms] [LOG] mounted @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[172717966ms] [LOG] isAiAvailable false true @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[172718080ms] [LOG] load 检测正常，页面非白屏 @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[172718580ms] [LOG] Report successfully @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[172718613ms] [TIMEEND] 完成注册: 0.107177734375 ms @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[172718636ms] [LOG] isAiDisabled false false @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[172718656ms] [LOG] mounted @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[172718657ms] [LOG] mounted @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[172718719ms] [LOG] isAiAvailable false true @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[172718734ms] [LOG] [Object, Object, Object, Object, Object] @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/B0009.dcbe8e49.js:0
+[172718823ms] [LOG] load 检测正常，页面非白屏 @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[172719402ms] [LOG] Report successfully @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[172719435ms] [TIMEEND] 完成注册: 0.089111328125 ms @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[172719472ms] [LOG] isAiDisabled false false @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[172719496ms] [LOG] mounted @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[172719550ms] [LOG] isAiAvailable false true @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[172719648ms] [LOG] load 检测正常，页面非白屏 @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[172728314ms] [LOG] Report successfully @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[172728350ms] [TIMEEND] 完成注册: 0.08984375 ms @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[172728375ms] [LOG] isAiDisabled false false @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[172728399ms] [LOG] mounted @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[172728400ms] [LOG] mounted @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[172728493ms] [LOG] isAiAvailable false true @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[172728597ms] [LOG] load 检测正常，页面非白屏 @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[172729113ms] [LOG] Report successfully @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[172729190ms] [TIMEEND] 完成注册: 0.090087890625 ms @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[172729219ms] [LOG] isAiDisabled false false @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[172729246ms] [LOG] mounted @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[172729248ms] [LOG] mounted @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[172729312ms] [LOG] isAiAvailable false true @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[172729413ms] [LOG] load 检测正常，页面非白屏 @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[172735368ms] [LOG] Report successfully @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[172761223ms] [LOG] Report successfully @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[172761264ms] [TIMEEND] 完成注册: 0.111083984375 ms @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[172761293ms] [LOG] isAiDisabled false false @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[172761318ms] [LOG] mounted @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[172761319ms] [LOG] mounted @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[172761404ms] [LOG] isAiAvailable false true @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[172761505ms] [LOG] load 检测正常，页面非白屏 @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[172943044ms] [TIMEEND] 完成注册: 0.492919921875 ms @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[172943113ms] [LOG] isAiDisabled false false @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[172943137ms] [LOG] mounted @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[172943139ms] [LOG] mounted @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[172943223ms] [LOG] isAiAvailable false true @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[172943310ms] [LOG] load 检测正常，页面非白屏 @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[172945723ms] [TIMEEND] 完成注册: 0.12109375 ms @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[172945753ms] [LOG] isAiDisabled false false @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[172945771ms] [LOG] mounted @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[172945885ms] [LOG] isAiAvailable false true @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[172945897ms] [LOG] load 检测正常，页面非白屏 @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[172951895ms] [LOG] Report successfully @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6
+[172953315ms] [LOG] isAiDisabled false false @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[172953341ms] [LOG] mounted @ https://s.thsi.cn/cd/ifind-java-thematic-bff-web-container/topic/js/chunk-common.5a989029.js:0
+[173010802ms] [LOG] receive iframe message: {type: generateClientCmd, value: Array(6)} @ https://s.thsi.cn/cd/ifind-java-ds-bff-web-container/super-command-web/assets/index-BAYqFyHp.js:51
+[173245839ms] [LOG] Report successfully @ https://s.thsi.cn/hxapp/m/base/js/skywalking.1.1.24.min.js:6

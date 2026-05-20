@@ -1,0 +1,16 @@
+{
+  "started_at": "2026-04-09T18:26:22.434920",
+  "codes": [
+    "092103107.IB",
+    "092203007.IB",
+    "092318004.IB",
+    "200218.IB",
+    "2102002.IB"
+  ],
+  "term_rows": 5,
+  "cashflow_rows": 68,
+  "cashflow_code_count": 5,
+  "errors": [],
+  "finished_at": "2026-04-09T18:26:24.096441",
+  "error_count": 0
+}

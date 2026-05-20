@@ -1,0 +1,24 @@
+horizons:
+  - "1M"
+  - "3M"
+  - "6M"
+rolling_tenors:
+  - "3M"
+  - "6M"
+  - "9M"
+  - "1Y"
+  - "2Y"
+long_fixed_tenors:
+  - "3Y"
+  - "5Y"
+  - "7Y"
+  - "10Y"
+long_frn_tenors:
+  - "3Y"
+  - "5Y"
+  - "7Y"
+  - "10Y"
+overlay_targets:
+  - "0D"
+  - "1Y"
+  - "2Y"

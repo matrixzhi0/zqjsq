@@ -1,0 +1,22 @@
+name: swap_daily
+description: Expected IRS and basis curve contract. Source table is still pending in phase 1.
+status: pending_source
+fields:
+  - name: as_of_date
+    type: date
+    required: true
+  - name: curve_name
+    type: string
+    required: true
+  - name: tenor_label
+    type: string
+    required: true
+  - name: tenor_years
+    type: number
+    required: true
+  - name: par_rate_pct
+    type: number
+    required: false
+  - name: basis_bp
+    type: number
+    required: false

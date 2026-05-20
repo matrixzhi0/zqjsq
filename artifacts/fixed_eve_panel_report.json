@@ -1,0 +1,53 @@
+{
+  "fair_value_csv": "outputs\\fixed_fair_value_panel.csv",
+  "output_csv": "outputs\\fixed_eve_panel.csv",
+  "summary": {
+    "row_count": 25326,
+    "bucket_counts": {
+      "treasury": 9342,
+      "local_gov": 9990,
+      "cdb": 5994
+    },
+    "strategy_counts": {
+      "roll_short": 14070,
+      "long_fixed": 11256
+    },
+    "min_start_date": "2024-01-02",
+    "max_start_date": "2025-06-30",
+    "max_eve_cost": 26.584084807909193
+  },
+  "shock_config": {
+    "parallel": {
+      "up_bp": 225,
+      "down_bp": -225
+    },
+    "front_end": {
+      "up_bp": 225,
+      "down_bp": -225,
+      "full_tenor_years": 2.0,
+      "fade_end_years": 5.0
+    },
+    "curve_shape": {
+      "steepener_bp": 225,
+      "flattener_bp": -225,
+      "short_end_years": 2.0,
+      "long_end_years": 10.0
+    },
+    "krd": {
+      "bump_bp": 1.0,
+      "key_tenors": [
+        "3M",
+        "6M",
+        "1Y",
+        "2Y",
+        "3Y",
+        "5Y",
+        "7Y",
+        "10Y"
+      ]
+    },
+    "basis": {
+      "irs_bp": 20
+    }
+  }
+}

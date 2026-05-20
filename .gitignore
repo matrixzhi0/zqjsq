@@ -1,0 +1,3 @@
+config/db.toml
+__pycache__/
+*.pyc

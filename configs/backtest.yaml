@@ -1,0 +1,14 @@
+date_range:
+  start_date: "2010-01-01"
+  end_date: "2026-04-09"
+rebalance_frequency: "monthly"
+trade_convention:
+  trade_calendar: "china_ib"
+  settle_lag_days: 1
+transaction_cost_bp:
+  treasury: 1
+  cdb: 2
+  local_gov: 3
+missing_data_fallback:
+  curve_lookup: "previous_available_date"
+  local_gov_benchmark: "treasury_curve_proxy"

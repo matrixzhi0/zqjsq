@@ -1,0 +1,2 @@
+[console_scripts]
+china-bond-demo = china_bond_calculator.demo:main

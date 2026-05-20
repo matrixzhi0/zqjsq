@@ -1,0 +1,11 @@
+{
+  "table": "ths_date_series_values",
+  "formula_count": 1,
+  "row_count": 23,
+  "playwright_session": "thslogin",
+  "fetched_at": "2026-04-09T12:55:11",
+  "per_formula_counts": {
+    "THS_DS('230003.IB','ths_ytm_bond','1','','2026-03-09','2026-04-09')": 23
+  },
+  "dry_run": false
+}

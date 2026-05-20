@@ -1,0 +1,89 @@
+Metadata-Version: 2.4
+Name: china-bond-calculator
+Version: 0.1.0
+Summary: QuantLib-based bond calculator with China market conventions and MySQL sample loaders.
+Requires-Python: >=3.12
+Description-Content-Type: text/markdown
+Requires-Dist: QuantLib-Python>=1.18
+Requires-Dist: pymysql>=1.1.0
+Provides-Extra: dev
+Requires-Dist: pytest>=9.0.0; extra == "dev"
+
+# China Bond Calculator
+
+基于 `QuantLib` 的中国债券计算器 V1。
+
+当前目标不是直接 fork `QuantLib`，而是在 `QuantLib` 的日期/计划表能力之上，补一层中国市场约定：
+
+- `PBOC_YTM`：用于净价/全价、YTM、应计利息、久期、DV01 的互算。
+- `CFETS_CNBD`：用于风险指标口径和曲线贴现输出。
+- `ZeroCurve`：支持线性插值与单调 Hermite 插值，便于后续贴近中债/CFETS 的曲线框架。
+
+## 当前覆盖
+
+- 固定利率债
+- 零息债
+- 净价/全价/YTM 互算
+- 应计利息
+- 修正久期、DV01、凸性
+- MySQL 样本读取
+- 使用 `ibh_fct_bond_daily_features + ciop` 的联动样本做 demo
+
+## 当前限制
+
+- FRN、含权债、分期还本只留了接口，尚未完整实现
+- 若发行主表无法提供精确到期日，会从 `issue_date + remaining_term_years` 推断到期日并自动校准付息频率
+- 未接入完整中国节假日日历与真实公告现金流表前，Schedule 先按 `Unadjusted` 生成
+
+## 安装
+
+```bash
+py -3.12 -m pip install -e .[dev]
+```
+
+## 数据库环境变量
+
+```bash
+set BOND_DB_HOST=127.0.0.1
+set BOND_DB_USER=replace_me
+set BOND_DB_PASSWORD=replace_me
+set BOND_DB_NAME=finance
+```
+
+PowerShell:
+
+```powershell
+$env:BOND_DB_HOST="127.0.0.1"
+$env:BOND_DB_USER="replace_me"
+$env:BOND_DB_PASSWORD="replace_me"
+$env:BOND_DB_NAME="finance"
+```
+
+## Demo
+
+默认会从 `ibh_fct_bond_daily_features` 和 `ciop` 联动样本中挑一只最近的固定利率债：
+
+```bash
+py -3.12 -m china_bond_calculator.demo
+```
+
+指定代码和日期：
+
+```bash
+py -3.12 -m china_bond_calculator.demo --code 809239.IB --trade-date 2025-06-30
+```
+
+## 测试
+
+单元测试：
+
+```bash
+py -3.12 -m pytest
+```
+
+联机数据库测试：
+
+```bash
+set RUN_DB_TESTS=1
+py -3.12 -m pytest -m integration
+```

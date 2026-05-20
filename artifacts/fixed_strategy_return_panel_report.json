@@ -1,0 +1,18 @@
+{
+  "fair_value_csv": "outputs\\fixed_fair_value_panel.csv",
+  "output_csv": "outputs\\fixed_strategy_return_panel.csv",
+  "summary": {
+    "row_count": 25326,
+    "bucket_counts": {
+      "treasury": 9342,
+      "local_gov": 9990,
+      "cdb": 5994
+    },
+    "strategy_counts": {
+      "roll_short": 14070,
+      "long_fixed": 11256
+    },
+    "min_start_date": "2024-01-02",
+    "max_start_date": "2025-06-30"
+  }
+}

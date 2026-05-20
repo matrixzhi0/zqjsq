@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "china-bond-calculator"
+version = "0.1.0"
+description = "QuantLib-based bond calculator with China market conventions and MySQL sample loaders."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+  "QuantLib-Python>=1.18",
+  "pymysql>=1.1.0",
+  "requests>=2.31.0",
+  "PyYAML>=6.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=9.0.0"]
+
+[project.scripts]
+china-bond-demo = "china_bond_calculator.demo:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-p no:cacheprovider"
+markers = [
+  "integration: live database integration tests",
+]

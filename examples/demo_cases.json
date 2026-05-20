@@ -1,0 +1,61 @@
+[
+  {
+    "id": "single_fixed_ytm",
+    "description": "固定利率债，按估值收益率重算单券价格与风险",
+    "args": [
+      "--code",
+      "809239.IB",
+      "--trade-date",
+      "2025-06-30"
+    ],
+    "golden_output": "examples/golden/single_fixed_ytm.json"
+  },
+  {
+    "id": "single_zero_coupon_ytm",
+    "description": "贴现国债/零息债，验证零息路径",
+    "args": [
+      "--code",
+      "259916.IB",
+      "--trade-date",
+      "2025-05-23"
+    ],
+    "golden_output": "examples/golden/single_zero_coupon_ytm.json"
+  },
+  {
+    "id": "single_local_gov_schedule",
+    "description": "地方政府债显式现金流路径",
+    "args": [
+      "--code",
+      "1905238.IB",
+      "--trade-date",
+      "2024-01-18"
+    ],
+    "golden_output": "examples/golden/single_local_gov_schedule.json"
+  },
+  {
+    "id": "portfolio_holdings_ytm",
+    "description": "组合 YTM 聚合与平行 10bp 场景",
+    "args": [
+      "--holdings",
+      "809239.IB:1000000,809236.IB:500000",
+      "--trade-date",
+      "2025-06-30",
+      "--parallel-shift-bp",
+      "10"
+    ],
+    "golden_output": "examples/golden/portfolio_holdings_ytm.json"
+  },
+  {
+    "id": "portfolio_positions_curve",
+    "description": "头寸表 + 曲线重估组合",
+    "args": [
+      "--positions-file",
+      "examples/positions_curve.csv",
+      "--curve-file",
+      "examples/curve_base.csv",
+      "--trade-date",
+      "2025-06-30"
+    ],
+    "golden_output": "examples/golden/portfolio_positions_curve.json"
+  }
+]

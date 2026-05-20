@@ -1,0 +1,26 @@
+parallel:
+  up_bp: 225
+  down_bp: -225
+front_end:
+  up_bp: 225
+  down_bp: -225
+  full_tenor_years: 2.0
+  fade_end_years: 5.0
+curve_shape:
+  steepener_bp: 225
+  flattener_bp: -225
+  short_end_years: 2.0
+  long_end_years: 10.0
+krd:
+  bump_bp: 1.0
+  key_tenors:
+    - "3M"
+    - "6M"
+    - "1Y"
+    - "2Y"
+    - "3Y"
+    - "5Y"
+    - "7Y"
+    - "10Y"
+basis:
+  irs_bp: 20

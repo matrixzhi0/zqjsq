@@ -1,0 +1,161 @@
+{
+  "sample": {
+    "row_count": 1542,
+    "code_count": 21,
+    "min_trade_date": "2024-01-10",
+    "max_trade_date": "2024-11-29"
+  },
+  "coverage": {
+    "obs_rows": 1542,
+    "term_rows": 1542,
+    "cashflow_rows": 1542
+  },
+  "consistency": {
+    "ciop_vs_cfets_clean": {
+      "count": 1542,
+      "avg_abs": 0.030439559014267294,
+      "p95_abs": 0.12448999999999795,
+      "max_abs": 0.8941999999999979
+    },
+    "cfets_ai_vs_linear_cashflow_ai": {
+      "count": 1542,
+      "avg_abs": 0.012883153268259206,
+      "p95_abs": 0.051667857142845386,
+      "max_abs": 0.8297280748387075
+    },
+    "cfets_coupon_vs_wind_coupon": {
+      "count": 1542,
+      "avg_abs": 0.19830090791180283,
+      "p95_abs": 0.3999999999999999,
+      "max_abs": 0.5999999999999999
+    }
+  },
+  "per_code_summary": {
+    "092103107.IB": {
+      "rows": 16,
+      "avg_abs_ciop_cfets_clean_gap": 0.004068749999998289,
+      "avg_abs_linear_ai_gap": 0.00015186036789372956,
+      "avg_abs_coupon_rate_gap": 0.261875
+    },
+    "092203007.IB": {
+      "rows": 13,
+      "avg_abs_ciop_cfets_clean_gap": 0.024684615384614972,
+      "avg_abs_linear_ai_gap": 0.000655158219706484,
+      "avg_abs_coupon_rate_gap": 0.24923076923076895
+    },
+    "092318004.IB": {
+      "rows": 73,
+      "avg_abs_ciop_cfets_clean_gap": 0.04001369863013746,
+      "avg_abs_linear_ai_gap": 0.005708159618821486,
+      "avg_abs_coupon_rate_gap": 0.08547945205479457
+    },
+    "200218.IB": {
+      "rows": 27,
+      "avg_abs_ciop_cfets_clean_gap": 0.010418518518518053,
+      "avg_abs_linear_ai_gap": 0.0010095530073786648,
+      "avg_abs_coupon_rate_gap": 0.41851851851851846
+    },
+    "2102002.IB": {
+      "rows": 5,
+      "avg_abs_ciop_cfets_clean_gap": 0.0017799999999994042,
+      "avg_abs_linear_ai_gap": 0.0003092307692328933,
+      "avg_abs_coupon_rate_gap": 0.23999999999999977
+    },
+    "210213.IB": {
+      "rows": 32,
+      "avg_abs_ciop_cfets_clean_gap": 0.002325000000001687,
+      "avg_abs_linear_ai_gap": 0.0012346497252758073,
+      "avg_abs_coupon_rate_gap": 0.3999999999999999
+    },
+    "210214.IB": {
+      "rows": 26,
+      "avg_abs_ciop_cfets_clean_gap": 0.005026923076924889,
+      "avg_abs_linear_ai_gap": 0.00034443979933154414,
+      "avg_abs_coupon_rate_gap": 0.23269230769230753
+    },
+    "210217.IB": {
+      "rows": 51,
+      "avg_abs_ciop_cfets_clean_gap": 0.005176470588236047,
+      "avg_abs_linear_ai_gap": 0.0008277816812341911,
+      "avg_abs_coupon_rate_gap": 0.3999999999999999
+    },
+    "210409.IB": {
+      "rows": 122,
+      "avg_abs_ciop_cfets_clean_gap": 0.017752459016393943,
+      "avg_abs_linear_ai_gap": 0.002306527515607224,
+      "avg_abs_coupon_rate_gap": 0.3999999999999999
+    },
+    "220214.IB": {
+      "rows": 159,
+      "avg_abs_ciop_cfets_clean_gap": 0.009325157232704277,
+      "avg_abs_linear_ai_gap": 0.004640103654890441,
+      "avg_abs_coupon_rate_gap": 0.270566037735849
+    },
+    "220217.IB": {
+      "rows": 145,
+      "avg_abs_ciop_cfets_clean_gap": 0.015428275862068757,
+      "avg_abs_linear_ai_gap": 0.005304119606864191,
+      "avg_abs_coupon_rate_gap": 0.2889655172413792
+    },
+    "220409.IB": {
+      "rows": 4,
+      "avg_abs_ciop_cfets_clean_gap": 0.03202500000000086,
+      "avg_abs_linear_ai_gap": 0.0006838837792628866,
+      "avg_abs_coupon_rate_gap": 0.22499999999999976
+    },
+    "230213.IB": {
+      "rows": 158,
+      "avg_abs_ciop_cfets_clean_gap": 0.020431645569619992,
+      "avg_abs_linear_ai_gap": 0.014802576853525812,
+      "avg_abs_coupon_rate_gap": 0.21772151898734152
+    },
+    "230214.IB": {
+      "rows": 182,
+      "avg_abs_ciop_cfets_clean_gap": 0.014426923076923205,
+      "avg_abs_linear_ai_gap": 0.005566715320035798,
+      "avg_abs_coupon_rate_gap": 0.23780219780219788
+    },
+    "230409.IB": {
+      "rows": 125,
+      "avg_abs_ciop_cfets_clean_gap": 0.03900240000000042,
+      "avg_abs_linear_ai_gap": 0.01180587922705411,
+      "avg_abs_coupon_rate_gap": 0.13000000000000012
+    },
+    "240213.IB": {
+      "rows": 128,
+      "avg_abs_ciop_cfets_clean_gap": 0.043639062499999604,
+      "avg_abs_linear_ai_gap": 0.027797528872282345,
+      "avg_abs_coupon_rate_gap": 0.02265625000000002
+    },
+    "240214.IB": {
+      "rows": 155,
+      "avg_abs_ciop_cfets_clean_gap": 0.04531741935483903,
+      "avg_abs_linear_ai_gap": 0.022936338936401523,
+      "avg_abs_coupon_rate_gap": 0.031354838709677445
+    },
+    "240216.IB": {
+      "rows": 87,
+      "avg_abs_ciop_cfets_clean_gap": 0.1354344827586208,
+      "avg_abs_linear_ai_gap": 0.017272888555721393,
+      "avg_abs_coupon_rate_gap": 0.02068965517241381
+    },
+    "240217.IB": {
+      "rows": 3,
+      "avg_abs_ciop_cfets_clean_gap": 0.0568333333333347,
+      "avg_abs_linear_ai_gap": 0.40843367225806976,
+      "avg_abs_coupon_rate_gap": 0.0
+    },
+    "240220.IB": {
+      "rows": 5,
+      "avg_abs_ciop_cfets_clean_gap": 0.07966000000000122,
+      "avg_abs_linear_ai_gap": 0.530282112258065,
+      "avg_abs_coupon_rate_gap": 0.0
+    },
+    "240409.IB": {
+      "rows": 26,
+      "avg_abs_ciop_cfets_clean_gap": 0.04488461538461435,
+      "avg_abs_linear_ai_gap": 0.007974447081669807,
+      "avg_abs_coupon_rate_gap": 0.08653846153846154
+    }
+  }
+}

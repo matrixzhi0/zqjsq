@@ -1,0 +1,20 @@
+{
+  "start_date": "2010-01-01",
+  "end_date": "2025-06-30",
+  "limit": 5000,
+  "output_csv": "outputs\\fixed_fair_value_panel_diagnostics_sample.csv",
+  "summary": {
+    "row_count": 4671,
+    "bucket_counts": {
+      "treasury": 1099,
+      "local_gov": 3335,
+      "cdb": 237
+    },
+    "calc_enriched_rows": 4671,
+    "max_abs_clean_gap": 3.1553991302606335,
+    "max_abs_duration_gap": 6.303409541406467,
+    "max_abs_dv01_gap": 0.0690253699388425,
+    "min_trade_date": "2024-01-02",
+    "max_trade_date": "2024-01-15"
+  }
+}

@@ -1,0 +1,301 @@
+- generic [ref=e3]:
+  - generic [ref=e5]:
+    - img [ref=e6] [cursor=pointer]
+    - separator [ref=e8]
+    - generic [ref=e9]: 数据函数-日期序列
+    - img [ref=e10]
+    - img [ref=e12] [cursor=pointer]
+    - separator [ref=e14]
+    - img [ref=e15] [cursor=pointer]
+  - generic [ref=e17]:
+    - navigation [ref=e20]:
+      - generic [ref=e21]:
+        - generic [ref=e23] [cursor=pointer]:
+          - img [ref=e24]
+          - generic "账号详情" [ref=e26]
+        - generic [ref=e27]:
+          - generic [ref=e28] [cursor=pointer]:
+            - img [ref=e29]
+            - generic "数据函数" [ref=e31]
+            - img [ref=e32]
+          - generic "基础函数" [ref=e38] [cursor=pointer]
+          - generic "日期序列" [ref=e43] [cursor=pointer]
+          - generic "实时行情" [ref=e48] [cursor=pointer]
+          - generic "高频序列" [ref=e53] [cursor=pointer]
+          - generic "日内快照" [ref=e58] [cursor=pointer]
+          - generic "历史行情" [ref=e63] [cursor=pointer]
+          - generic "经济数据库(EDB)" [ref=e68] [cursor=pointer]
+          - generic [ref=e70] [cursor=pointer]:
+            - generic "专题报表" [ref=e73]
+            - img [ref=e74]
+        - generic [ref=e76]:
+          - generic [ref=e77] [cursor=pointer]:
+            - img [ref=e78]
+            - generic "特色数据" [ref=e80]
+            - img [ref=e81]
+          - generic "智能选股" [ref=e87] [cursor=pointer]
+          - generic "公告查询" [ref=e92] [cursor=pointer]
+          - generic "期股联动" [ref=e97] [cursor=pointer]
+        - generic [ref=e98]:
+          - generic [ref=e99] [cursor=pointer]:
+            - img [ref=e100]
+            - generic "查询函数" [ref=e102]
+            - img [ref=e103]
+          - generic "日期查询" [ref=e109] [cursor=pointer]
+          - generic "日期偏移" [ref=e114] [cursor=pointer]
+        - generic [ref=e115]:
+          - generic [ref=e116] [cursor=pointer]:
+            - img [ref=e117]
+            - generic "增值付费功能" [ref=e119]
+            - img [ref=e120]
+          - generic "债券中介报价" [ref=e126] [cursor=pointer]
+          - generic "基金实时估值(日)" [ref=e131] [cursor=pointer]
+          - generic "基金实时估值(分钟)" [ref=e136] [cursor=pointer]
+    - main [ref=e138]:
+      - generic [ref=e360]:
+        - generic [ref=e363]:
+          - generic [ref=e364]:
+            - generic [ref=e365]: 选择类型
+            - generic [ref=e366] [cursor=pointer]:
+              - textbox
+              - generic [ref=e367]: 债券
+              - img [ref=e370]
+          - generic [ref=e372]:
+            - generic [ref=e375]:
+              - generic [ref=e376]:
+                - generic [ref=e379]:
+                  - generic [ref=e381] [cursor=pointer]: 标的范围
+                  - generic [ref=e383] [cursor=pointer]: 已选(0)
+                - generic [ref=e385]:
+                  - table [ref=e587]:
+                    - rowgroup [ref=e590]:
+                      - row " 同花顺分类" [ref=e970]:
+                        - cell " 同花顺分类" [ref=e971]:
+                          - generic "同花顺分类" [ref=e972]:
+                            - generic [ref=e974]:
+                              - generic [ref=e976] [cursor=pointer]: 
+                              - generic "同花顺分类" [ref=e979]
+                      - row " 中债分类" [ref=e980]:
+                        - cell " 中债分类" [ref=e981]:
+                          - generic "中债分类" [ref=e982]:
+                            - generic [ref=e984]:
+                              - generic [ref=e986] [cursor=pointer]: 
+                              - generic "中债分类" [ref=e989]
+                      - row " 外汇交易中心分类" [ref=e990]:
+                        - cell " 外汇交易中心分类" [ref=e991]:
+                          - generic "外汇交易中心分类" [ref=e992]:
+                            - generic [ref=e994]:
+                              - generic [ref=e996] [cursor=pointer]: 
+                              - generic "外汇交易中心分类" [ref=e999]
+                      - row " 清算所分类" [ref=e1000]:
+                        - cell " 清算所分类" [ref=e1001]:
+                          - generic "清算所分类" [ref=e1002]:
+                            - generic [ref=e1004]:
+                              - generic [ref=e1006] [cursor=pointer]: 
+                              - generic "清算所分类" [ref=e1009]
+                      - row " 概念板块" [ref=e1010]:
+                        - cell " 概念板块" [ref=e1011]:
+                          - generic "概念板块" [ref=e1012]:
+                            - generic [ref=e1014]:
+                              - generic [ref=e1016] [cursor=pointer]: 
+                              - generic "概念板块" [ref=e1019]
+                      - row " 债券市场" [ref=e1020]:
+                        - cell " 债券市场" [ref=e1021]:
+                          - generic "债券市场" [ref=e1022]:
+                            - generic [ref=e1024]:
+                              - generic [ref=e1026] [cursor=pointer]: 
+                              - generic "债券市场" [ref=e1029]
+                      - row " 债券类型" [ref=e1030]:
+                        - cell " 债券类型" [ref=e1031]:
+                          - generic "债券类型" [ref=e1032]:
+                            - generic [ref=e1034]:
+                              - generic [ref=e1036] [cursor=pointer]: 
+                              - generic "债券类型" [ref=e1039]
+                      - row " 近期发行债券" [ref=e1040]:
+                        - cell " 近期发行债券" [ref=e1041]:
+                          - generic "近期发行债券" [ref=e1042]:
+                            - generic [ref=e1044]:
+                              - generic [ref=e1046] [cursor=pointer]: 
+                              - generic "近期发行债券" [ref=e1049]
+                      - row " 已到期债券" [ref=e1050]:
+                        - cell " 已到期债券" [ref=e1051]:
+                          - generic "已到期债券" [ref=e1052]:
+                            - generic [ref=e1054]:
+                              - generic [ref=e1056] [cursor=pointer]: 
+                              - generic "已到期债券" [ref=e1059]
+                      - row " 国债期货标的" [ref=e1060]:
+                        - cell " 国债期货标的" [ref=e1061]:
+                          - generic "国债期货标的" [ref=e1062]:
+                            - generic [ref=e1064]:
+                              - generic [ref=e1066] [cursor=pointer]: 
+                              - generic "国债期货标的" [ref=e1069]
+                      - row " 计息方式" [ref=e1070]:
+                        - cell " 计息方式" [ref=e1071]:
+                          - generic "计息方式" [ref=e1072]:
+                            - generic [ref=e1074]:
+                              - generic [ref=e1076] [cursor=pointer]: 
+                              - generic "计息方式" [ref=e1079]
+                      - row " 含权方式" [ref=e1080]:
+                        - cell " 含权方式" [ref=e1081]:
+                          - generic "含权方式" [ref=e1082]:
+                            - generic [ref=e1084]:
+                              - generic [ref=e1086] [cursor=pointer]: 
+                              - generic "含权方式" [ref=e1089]
+                      - row " 剩余期限" [ref=e1090]:
+                        - cell " 剩余期限" [ref=e1091]:
+                          - generic "剩余期限" [ref=e1092]:
+                            - generic [ref=e1094]:
+                              - generic [ref=e1096] [cursor=pointer]: 
+                              - generic "剩余期限" [ref=e1099]
+                      - row " 回购" [ref=e1100]:
+                        - cell " 回购" [ref=e1101]:
+                          - generic "回购" [ref=e1102]:
+                            - generic [ref=e1104]:
+                              - generic [ref=e1106] [cursor=pointer]: 
+                              - generic "回购" [ref=e1109]
+                      - row " 主体信用评级" [ref=e1110]:
+                        - cell " 主体信用评级" [ref=e1111]:
+                          - generic "主体信用评级" [ref=e1112]:
+                            - generic [ref=e1114]:
+                              - generic [ref=e1116] [cursor=pointer]: 
+                              - generic "主体信用评级" [ref=e1119]
+                      - row " 债券信用评级" [ref=e1120]:
+                        - cell " 债券信用评级" [ref=e1121]:
+                          - generic "债券信用评级" [ref=e1122]:
+                            - generic [ref=e1124]:
+                              - generic [ref=e1126] [cursor=pointer]: 
+                              - generic "债券信用评级" [ref=e1129]
+                      - row " 信用债申万行业" [ref=e1130]:
+                        - cell " 信用债申万行业" [ref=e1131]:
+                          - generic "信用债申万行业" [ref=e1132]:
+                            - generic [ref=e1134]:
+                              - generic [ref=e1136] [cursor=pointer]: 
+                              - generic "信用债申万行业" [ref=e1139]
+                  - generic [ref=e404]:
+                    - generic:
+                      - generic [ref=e405]: 暂无已选
+                      - generic [ref=e406]: 请先在标的范围添加
+              - generic [ref=e407] [cursor=pointer]:
+                - img [ref=e408]
+                - textbox
+            - generic [ref=e414]:
+              - generic [ref=e415]:
+                - generic [ref=e418]:
+                  - generic [ref=e420] [cursor=pointer]: 指标选择
+                  - generic [ref=e422] [cursor=pointer]: 已选(0)
+                - generic [ref=e424]:
+                  - table [ref=e766]:
+                    - rowgroup [ref=e769]:
+                      - row " 债券全部指标" [ref=e1140]:
+                        - cell " 债券全部指标" [ref=e1141]:
+                          - generic [ref=e1144]:
+                            - generic [ref=e1146] [cursor=pointer]: 
+                            - generic "债券全部指标" [ref=e1149]
+                      - row " 回购全部指标" [ref=e1150]:
+                        - cell " 回购全部指标" [ref=e1151]:
+                          - generic [ref=e1154]:
+                            - generic [ref=e1156] [cursor=pointer]: 
+                            - generic "回购全部指标" [ref=e1159]
+                      - row " 可转债全部指标" [ref=e1160]:
+                        - cell " 可转债全部指标" [ref=e1161]:
+                          - generic [ref=e1164]:
+                            - generic [ref=e1166] [cursor=pointer]: 
+                            - generic "可转债全部指标" [ref=e1169]
+                  - generic [ref=e443]:
+                    - generic:
+                      - generic [ref=e444]: 暂无已选
+                      - generic [ref=e445]: 请先在指标选择添加
+              - generic [ref=e446] [cursor=pointer]:
+                - img [ref=e447]
+                - textbox
+        - generic [ref=e451]:
+          - generic [ref=e453]:
+            - generic [ref=e454] [cursor=pointer]:
+              - img [ref=e455]
+              - generic [ref=e457]: 参数设置
+              - img "收起" [ref=e458]
+            - generic [ref=e460]:
+              - generic [ref=e461]:
+                - generic [ref=e462]: 日期切片方式
+                - generic [ref=e463]:
+                  - generic [ref=e464] [cursor=pointer]:
+                    - radio "默认序列" [checked]
+                    - generic [ref=e467]: 默认序列
+                  - generic [ref=e468] [cursor=pointer]:
+                    - radio "自定义序列"
+                    - generic [ref=e471]: 自定义序列
+              - generic [ref=e472]:
+                - generic [ref=e473]: 时间范围
+                - generic [ref=e474]:
+                  - textbox "开始日期" [ref=e476]: 2026-03-09
+                  - generic [ref=e477]: 至
+                  - textbox "结束日期" [ref=e479]: 2026-04-09
+                  - img [ref=e482]
+              - generic [ref=e486]:
+                - generic [ref=e487]: 非交易间隔处理
+                - generic [ref=e488] [cursor=pointer]:
+                  - textbox
+                  - generic [ref=e489]: 沿用之前数据
+                  - img [ref=e492]
+              - generic [ref=e494]:
+                - generic [ref=e495]: 时间周期
+                - generic [ref=e496] [cursor=pointer]:
+                  - textbox
+                  - generic [ref=e497]: 日
+                  - img [ref=e500]
+              - generic [ref=e502]:
+                - generic [ref=e503]: 日期类型
+                - generic [ref=e504] [cursor=pointer]:
+                  - textbox
+                  - generic [ref=e505]: 交易日
+                  - img [ref=e508]
+              - generic [ref=e510] [cursor=pointer]:
+                - checkbox "代码索引"
+                - generic [ref=e513]: 代码索引
+              - generic [ref=e514]:
+                - generic [ref=e515]: 输出格式
+                - generic [ref=e516] [cursor=pointer]:
+                  - textbox
+                  - generic [ref=e517]: dataframe
+                  - img [ref=e520]
+            - generic [ref=e522]:
+              - generic [ref=e523] [cursor=pointer]:
+                - textbox
+                - generic [ref=e524]: Python
+                - img [ref=e527]
+              - button "生成并取数" [ref=e529] [cursor=pointer]:
+                - img [ref=e530]
+                - generic [ref=e532]: 生成并取数
+                - separator [ref=e533]
+                - img [ref=e535]
+          - generic [ref=e537]:
+            - generic [ref=e539]:
+              - generic [ref=e540]:
+                - generic [ref=e541]: 命令结果
+                - generic [ref=e542]:
+                  - button "自建命令" [ref=e543] [cursor=pointer]:
+                    - img [ref=e544]
+                    - text: 自建命令
+                  - separator [ref=e546]
+                  - button "清空命令" [disabled] [ref=e547]:
+                    - img [ref=e548]
+                  - button "复制命令" [disabled] [ref=e550]:
+                    - img [ref=e551]
+              - generic [ref=e554]:
+                - generic [ref=e556]:
+                  - generic [ref=e559] [cursor=pointer]:
+                    - text: Sheet1
+                    - img [ref=e560]:
+                      - generic [ref=e561]: "0"
+                  - img [ref=e564] [cursor=pointer]
+                - generic [ref=e571]:
+                  - generic [ref=e572]: 暂无命令
+                  - generic [ref=e573]: 请选择标的范围和指标，并点击生成命令
+            - generic [ref=e577]:
+              - generic [ref=e578]:
+                - text: 数据结果
+                - generic [ref=e579]: （仅展示部分预览数据）
+                - button "切换中文全称" [ref=e581] [cursor=pointer]
+              - generic [ref=e583]:
+                - generic [ref=e584]: 暂无数据
+                - generic [ref=e585]: 请选择标的范围和指标，并点击生成命令并取数

@@ -1,0 +1,41 @@
+fixed_income_research:
+  asset_buckets:
+    treasury:
+      labels:
+        - "国债"
+      benchmark_source: "WindEDB_TB_ytm"
+      benchmark_curve_kind: "ytm"
+      benchmark_proxy: "treasury_ytm"
+    local_gov:
+      labels:
+        - "地方政府债"
+      benchmark_source: "WindEDB_TB_ytm"
+      benchmark_curve_kind: "ytm"
+      benchmark_proxy: "treasury_ytm_proxy"
+      notes: "Uses Treasury curve until a dedicated local-government curve is loaded."
+    cdb:
+      labels:
+        - "金融债"
+      text_contains_any:
+        - "国开"
+        - "国家开发银行"
+      benchmark_source: "WindEDB_CDB_ytm"
+      benchmark_curve_kind: "ytm"
+      benchmark_proxy: "cdb_ytm"
+  curve_sources:
+    WindEDB_TB_ytm:
+      curve_family: "TB"
+      tenor_range: ["0D", "50Y"]
+    WindEDB_CDB_ytm:
+      curve_family: "CDB"
+      tenor_range: ["0D", "50Y"]
+    WindEDB_FR007:
+      curve_family: "FR007"
+      tenor_range: ["0D", "10Y"]
+  issuer_buckets:
+    cdb:
+      display_name: "国家开发银行"
+    treasury:
+      display_name: "财政部"
+    local_gov:
+      display_name: "地方政府"

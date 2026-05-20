@@ -1,0 +1,50 @@
+name: curve_daily
+description: Daily benchmark and rate curves loaded from Wind into normalized long format.
+source_tables:
+  - wind_time_series_values
+  - wind_time_series_catalog
+join_keys:
+  - source
+  - wind_code
+primary_keys:
+  - source
+  - wind_code
+  - field_name
+  - obs_time
+fields:
+  - name: source
+    type: string
+    required: true
+  - name: mode
+    type: string
+    required: true
+  - name: wind_code
+    type: string
+    required: true
+  - name: obs_time
+    type: date
+    required: true
+  - name: field_name
+    type: string
+    required: true
+  - name: value_num
+    type: number
+    required: false
+  - name: curve_family
+    type: string
+    required: false
+  - name: curve_kind
+    type: string
+    required: false
+  - name: issuer_bucket
+    type: string
+    required: false
+  - name: tenor_label
+    type: string
+    required: false
+  - name: tenor_years
+    type: number
+    required: false
+  - name: display_name
+    type: string
+    required: false

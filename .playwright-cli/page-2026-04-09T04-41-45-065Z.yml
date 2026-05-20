@@ -1,0 +1,195 @@
+- generic [ref=e1]:
+  - generic [ref=e3]:
+    - generic [ref=e5]:
+      - img [ref=e6] [cursor=pointer]
+      - separator [ref=e8]
+      - generic [ref=e9]: 数据函数-日期序列
+      - img [ref=e10]
+      - img [ref=e12] [cursor=pointer]
+      - separator [ref=e14]
+      - img [ref=e15] [cursor=pointer]
+    - generic [ref=e17]:
+      - navigation [ref=e20]:
+        - generic [ref=e21]:
+          - generic [ref=e23] [cursor=pointer]:
+            - img [ref=e24]
+            - generic "账号详情" [ref=e26]
+          - generic [ref=e27]:
+            - generic [ref=e28] [cursor=pointer]:
+              - img [ref=e29]
+              - generic "数据函数" [ref=e31]
+              - img [ref=e32]
+            - generic "基础函数" [ref=e38] [cursor=pointer]
+            - generic "日期序列" [ref=e43] [cursor=pointer]
+            - generic "实时行情" [ref=e48] [cursor=pointer]
+            - generic "高频序列" [ref=e53] [cursor=pointer]
+            - generic "日内快照" [ref=e58] [cursor=pointer]
+            - generic "历史行情" [ref=e63] [cursor=pointer]
+            - generic "经济数据库(EDB)" [ref=e68] [cursor=pointer]
+            - generic [ref=e70] [cursor=pointer]:
+              - generic "专题报表" [ref=e73]
+              - img [ref=e74]
+          - generic [ref=e76]:
+            - generic [ref=e77] [cursor=pointer]:
+              - img [ref=e78]
+              - generic "特色数据" [ref=e80]
+              - img [ref=e81]
+            - generic "智能选股" [ref=e87] [cursor=pointer]
+            - generic "公告查询" [ref=e92] [cursor=pointer]
+            - generic "期股联动" [ref=e97] [cursor=pointer]
+          - generic [ref=e98]:
+            - generic [ref=e99] [cursor=pointer]:
+              - img [ref=e100]
+              - generic "查询函数" [ref=e102]
+              - img [ref=e103]
+            - generic "日期查询" [ref=e109] [cursor=pointer]
+            - generic "日期偏移" [ref=e114] [cursor=pointer]
+          - generic [ref=e115]:
+            - generic [ref=e116] [cursor=pointer]:
+              - img [ref=e117]
+              - generic "增值付费功能" [ref=e119]
+              - img [ref=e120]
+            - generic "债券中介报价" [ref=e126] [cursor=pointer]
+            - generic "基金实时估值(日)" [ref=e131] [cursor=pointer]
+            - generic "基金实时估值(分钟)" [ref=e136] [cursor=pointer]
+      - main [ref=e138]:
+        - generic [ref=e140]:
+          - generic [ref=e143]:
+            - generic [ref=e144]:
+              - generic [ref=e145]: 选择类型
+              - generic [ref=e146] [cursor=pointer]:
+                - textbox [ref=e147]
+                - img [ref=e150]
+            - generic [ref=e152]:
+              - generic [ref=e155]:
+                - generic [ref=e156]:
+                  - generic [ref=e159]:
+                    - generic [ref=e161] [cursor=pointer]: 标的范围
+                    - generic [ref=e163] [cursor=pointer]: 已选(0)
+                  - generic [ref=e166]:
+                    - generic [ref=e175]:
+                      - generic [ref=e181]:
+                        - table:
+                          - rowgroup
+                      - generic [ref=e183]: 暂无数据
+                    - generic [ref=e185]:
+                      - generic:
+                        - generic [ref=e186]: 暂无已选
+                        - generic [ref=e187]: 请先在标的范围添加
+                - generic [ref=e188] [cursor=pointer]:
+                  - img [ref=e189]
+                  - textbox [active]
+              - generic [ref=e195]:
+                - generic [ref=e196]:
+                  - generic [ref=e199]:
+                    - generic [ref=e201] [cursor=pointer]: 指标选择
+                    - generic [ref=e203] [cursor=pointer]: 已选(0)
+                  - generic [ref=e206]:
+                    - generic [ref=e215]:
+                      - generic [ref=e221]:
+                        - table:
+                          - rowgroup
+                      - generic [ref=e223]: 暂无数据
+                    - generic [ref=e225]:
+                      - generic:
+                        - generic [ref=e226]: 暂无已选
+                        - generic [ref=e227]: 请先在指标选择添加
+                - generic [ref=e228] [cursor=pointer]:
+                  - img [ref=e229]
+                  - textbox
+          - generic [ref=e233]:
+            - generic [ref=e235]:
+              - generic [ref=e236] [cursor=pointer]:
+                - img [ref=e237]
+                - generic [ref=e239]: 参数设置
+                - img "收起" [ref=e240]
+              - generic [ref=e242]:
+                - generic [ref=e243]:
+                  - generic [ref=e244]: 日期切片方式
+                  - generic [ref=e245]:
+                    - generic [ref=e246] [cursor=pointer]:
+                      - radio "默认序列" [checked]
+                      - generic [ref=e249]: 默认序列
+                    - generic [ref=e250] [cursor=pointer]:
+                      - radio "自定义序列"
+                      - generic [ref=e253]: 自定义序列
+                - generic [ref=e254]:
+                  - generic [ref=e255]: 时间范围
+                  - generic [ref=e256]:
+                    - textbox "开始日期" [ref=e258]: 2026-03-09
+                    - generic [ref=e259]: 至
+                    - textbox "结束日期" [ref=e261]: 2026-04-09
+                    - img [ref=e264]
+                - generic [ref=e268]:
+                  - generic [ref=e269]: 非交易间隔处理
+                  - generic [ref=e270] [cursor=pointer]:
+                    - textbox
+                    - generic [ref=e271]: 沿用之前数据
+                    - img [ref=e274]
+                - generic [ref=e276]:
+                  - generic [ref=e277]: 时间周期
+                  - generic [ref=e278] [cursor=pointer]:
+                    - textbox
+                    - generic [ref=e279]: 日
+                    - img [ref=e282]
+                - generic [ref=e284]:
+                  - generic [ref=e285]: 日期类型
+                  - generic [ref=e286] [cursor=pointer]:
+                    - textbox
+                    - generic [ref=e287]: 交易日
+                    - img [ref=e290]
+                - generic [ref=e292] [cursor=pointer]:
+                  - checkbox "代码索引"
+                  - generic [ref=e295]: 代码索引
+                - generic [ref=e296]:
+                  - generic [ref=e297]: 输出格式
+                  - generic [ref=e298] [cursor=pointer]:
+                    - textbox
+                    - generic [ref=e299]: dataframe
+                    - img [ref=e302]
+              - generic [ref=e304]:
+                - generic [ref=e305] [cursor=pointer]:
+                  - textbox
+                  - generic [ref=e306]: Python
+                  - img [ref=e309]
+                - button "生成并取数" [ref=e311] [cursor=pointer]:
+                  - img [ref=e312]
+                  - generic [ref=e314]: 生成并取数
+                  - separator [ref=e315]
+                  - img [ref=e317]
+            - generic [ref=e319]:
+              - generic [ref=e321]:
+                - generic [ref=e322]:
+                  - generic [ref=e323]: 命令结果
+                  - generic [ref=e324]:
+                    - button "自建命令" [ref=e325] [cursor=pointer]:
+                      - img [ref=e326]
+                      - text: 自建命令
+                    - separator [ref=e328]
+                    - button "清空命令" [disabled] [ref=e329]:
+                      - img [ref=e330]
+                    - button "复制命令" [disabled] [ref=e332]:
+                      - img [ref=e333]
+                - generic [ref=e336]:
+                  - generic [ref=e338]:
+                    - generic [ref=e341] [cursor=pointer]:
+                      - text: Sheet1
+                      - img [ref=e342]:
+                        - generic [ref=e343]: "0"
+                    - img [ref=e346] [cursor=pointer]
+                  - generic [ref=e353]:
+                    - generic [ref=e354]: 暂无命令
+                    - generic [ref=e355]: 请选择标的范围和指标，并点击生成命令
+              - generic [ref=e359]:
+                - generic [ref=e360]:
+                  - text: 数据结果
+                  - generic [ref=e361]: （仅展示部分预览数据）
+                  - button "切换中文全称" [ref=e363] [cursor=pointer]
+                - generic [ref=e365]:
+                  - generic [ref=e366]: 暂无数据
+                  - generic [ref=e367]: 请选择标的范围和指标，并点击生成命令并取数
+  - generic:
+    - list:
+      - alert [ref=e368]:
+        - img [ref=e370]
+        - generic [ref=e372]: 登录状态已过期，请重新登录，3秒后返回首页

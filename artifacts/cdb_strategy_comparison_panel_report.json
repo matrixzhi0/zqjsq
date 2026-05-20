@@ -1,0 +1,104 @@
+{
+  "output_csv": "outputs\\cdb_strategy_comparison_panel.csv",
+  "summary": {
+    "row_count": 11166,
+    "strategy_counts": {
+      "roll_short": 3330,
+      "long_fixed": 2664,
+      "long_frn": 2508,
+      "fixed_plus_irs": 2664
+    },
+    "strategy_metrics": {
+      "roll_short": {
+        "avg_gross_hpr": 0.005676875384384384,
+        "avg_excess_return": 0.005276875384384384,
+        "avg_eve_cost": 2.0913591724234233
+      },
+      "long_fixed": {
+        "avg_gross_hpr": 0.017915038723723724,
+        "avg_excess_return": 0.017515038723723723,
+        "avg_eve_cost": 14.242576239560812
+      },
+      "long_frn": {
+        "avg_gross_hpr": 0.006246639771395176,
+        "avg_excess_return": 0.005846639771395176,
+        "avg_eve_cost": 5.486151315789473
+      },
+      "fixed_plus_irs": {
+        "avg_gross_hpr": 0.006503783220169798,
+        "avg_excess_return": 0.006103783220169799,
+        "avg_eve_cost": 1.5445076669356945
+      }
+    },
+    "horizon_metrics": {
+      "roll_short:1M": {
+        "avg_gross_hpr": 0.002183548855855856,
+        "avg_excess_return": 0.0017835488558558558,
+        "avg_eve_cost": 2.0913591724234233
+      },
+      "roll_short:3M": {
+        "avg_gross_hpr": 0.005599943234234235,
+        "avg_excess_return": 0.005199943234234235,
+        "avg_eve_cost": 2.0913591724234233
+      },
+      "roll_short:6M": {
+        "avg_gross_hpr": 0.009247134063063064,
+        "avg_excess_return": 0.008847134063063063,
+        "avg_eve_cost": 2.0913591724234233
+      },
+      "long_fixed:1M": {
+        "avg_gross_hpr": 0.006094485810810811,
+        "avg_excess_return": 0.005694485810810811,
+        "avg_eve_cost": 14.242576239560812
+      },
+      "long_fixed:3M": {
+        "avg_gross_hpr": 0.01747647713963964,
+        "avg_excess_return": 0.01707647713963964,
+        "avg_eve_cost": 14.242576239560812
+      },
+      "long_fixed:6M": {
+        "avg_gross_hpr": 0.03017415322072072,
+        "avg_excess_return": 0.02977415322072072,
+        "avg_eve_cost": 14.242576239560812
+      },
+      "long_frn:1M": {
+        "avg_gross_hpr": 0.0026590601763593078,
+        "avg_excess_return": 0.002259060176359308,
+        "avg_eve_cost": 5.486151315789473
+      },
+      "long_frn:3M": {
+        "avg_gross_hpr": 0.006555077861953296,
+        "avg_excess_return": 0.006155077861953297,
+        "avg_eve_cost": 5.486151315789473
+      },
+      "long_frn:6M": {
+        "avg_gross_hpr": 0.009525781275872922,
+        "avg_excess_return": 0.009125781275872921,
+        "avg_eve_cost": 5.486151315789473
+      },
+      "fixed_plus_irs:1M": {
+        "avg_gross_hpr": 0.002040351759128351,
+        "avg_excess_return": 0.0016403517591283509,
+        "avg_eve_cost": 1.5445076669356945
+      },
+      "fixed_plus_irs:3M": {
+        "avg_gross_hpr": 0.006672303672801595,
+        "avg_excess_return": 0.006272303672801595,
+        "avg_eve_cost": 1.5445076669356945
+      },
+      "fixed_plus_irs:6M": {
+        "avg_gross_hpr": 0.010798694228579452,
+        "avg_excess_return": 0.01039869422857945,
+        "avg_eve_cost": 1.5445076669356945
+      }
+    },
+    "min_start_date": "2024-01-10",
+    "max_start_date": "2024-11-29"
+  },
+  "assumptions": [
+    "long_frn is limited to CDB floating-rate bonds whose Wind base_rate does not contain LPR.",
+    "FRN return uses CFETS full price and realized Wind cashflow rows.",
+    "FRN EVE uses ciop DV01 as a short-end sensitivity proxy under 225bp shocks.",
+    "fixed_plus_irs uses an idealized pay-fixed FR007 swap synthesized from FR007 curves."
+  ]
+}

@@ -1,0 +1,54 @@
+name: bond_daily
+description: Joined daily bond features and valuation snapshots for fair-value and strategy panels.
+source_tables:
+  - ibh_fct_bond_daily_features
+  - ciop
+join_keys:
+  - windcode = code
+  - trade_date = date
+primary_keys:
+  - trade_date
+  - windcode
+fields:
+  - name: trade_date
+    type: date
+    required: true
+  - name: windcode
+    type: string
+    required: true
+  - name: bond_short_name
+    type: string
+    required: false
+  - name: bond_type_cfets
+    type: string
+    required: false
+  - name: issuer_name
+    type: string
+    required: false
+  - name: rate_type
+    type: string
+    required: false
+  - name: coupon_rate_pct
+    type: number
+    required: false
+  - name: remaining_term_years
+    type: number
+    required: false
+  - name: issue_date
+    type: date
+    required: false
+  - name: YIELD_CNBD
+    type: number
+    required: false
+  - name: NET_CNBD
+    type: number
+    required: false
+  - name: MODIDURA_CNBD
+    type: number
+    required: false
+  - name: CNVXTY_CNBD
+    type: number
+    required: false
+  - name: VOBP_CNBD
+    type: number
+    required: false

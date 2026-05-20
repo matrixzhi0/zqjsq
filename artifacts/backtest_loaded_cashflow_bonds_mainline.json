@@ -1,0 +1,136 @@
+{
+  "processed": 1796,
+  "clean_price": {
+    "mean": 0.0029374337671063374,
+    "p50": 0.0021591747141513906,
+    "p90": 0.0068001018837051674,
+    "p99": 0.009297132513581373,
+    "max": 0.01145860864652093
+  },
+  "duration": {
+    "mean": 0.0018980176661235874,
+    "p50": 0.0016072086184646395,
+    "p90": 0.0037121566567668296,
+    "p99": 0.008160026356332395,
+    "max": 0.010680143690649402
+  },
+  "dv01": {
+    "mean": 2.912163111073677e-05,
+    "p50": 2.501516442696139e-05,
+    "p90": 5.794750247569043e-05,
+    "p99": 8.591519653049491e-05,
+    "max": 0.00010639357170258434
+  },
+  "worst_clean": [
+    {
+      "code": "2105769.IB",
+      "trade_date": "2024-02-27",
+      "clean_abs": 0.01145860864652093,
+      "duration_abs": 1.94577640044713e-06,
+      "dv01_abs": 4.651542014785792e-05,
+      "explicit_cashflow_count": 60,
+      "ciop_net_price": 116.3188,
+      "calc_clean_price": 116.33025860864652,
+      "fit_error": 0.0
+    },
+    {
+      "code": "2105768.IB",
+      "trade_date": "2024-02-27",
+      "clean_abs": 0.010751731089698069,
+      "duration_abs": 0.00012014162208373591,
+      "dv01_abs": 7.3075392150456775e-06,
+      "explicit_cashflow_count": 60,
+      "ciop_net_price": 117.5072,
+      "calc_clean_price": 117.5179517310897,
+      "fit_error": 0.0
+    },
+    {
+      "code": "173784.IB",
+      "trade_date": "2024-01-09",
+      "clean_abs": 0.010663246995392228,
+      "duration_abs": 0.003359683086672227,
+      "dv01_abs": 3.7733236790349345e-05,
+      "explicit_cashflow_count": 30,
+      "ciop_net_price": 106.521,
+      "calc_clean_price": 106.51033675300461,
+      "fit_error": 0.0
+    },
+    {
+      "code": "2105769.IB",
+      "trade_date": "2024-02-29",
+      "clean_abs": 0.010340287120570224,
+      "duration_abs": 7.840403474901336e-05,
+      "dv01_abs": 1.2189828211772724e-05,
+      "explicit_cashflow_count": 60,
+      "ciop_net_price": 117.2406,
+      "calc_clean_price": 117.25094028712057,
+      "fit_error": 0.0
+    },
+    {
+      "code": "2105769.IB",
+      "trade_date": "2024-03-01",
+      "clean_abs": 0.010286905958551529,
+      "duration_abs": 0.0027738217737187654,
+      "dv01_abs": 6.574866392650147e-05,
+      "explicit_cashflow_count": 60,
+      "ciop_net_price": 116.8206,
+      "calc_clean_price": 116.83088690595855,
+      "fit_error": 0.0
+    },
+    {
+      "code": "173784.IB",
+      "trade_date": "2024-01-23",
+      "clean_abs": 0.009968985616978898,
+      "duration_abs": 0.003485852215061591,
+      "dv01_abs": 1.1996922590573611e-05,
+      "explicit_cashflow_count": 30,
+      "ciop_net_price": 106.8349,
+      "calc_clean_price": 106.82493101438303,
+      "fit_error": 0.0
+    },
+    {
+      "code": "198779.IB",
+      "trade_date": "2024-02-26",
+      "clean_abs": 0.009906536813545586,
+      "duration_abs": 0.00045616707270568213,
+      "dv01_abs": 4.2806441818810104e-05,
+      "explicit_cashflow_count": 60,
+      "ciop_net_price": 104.4306,
+      "calc_clean_price": 104.44050653681354,
+      "fit_error": 0.0
+    },
+    {
+      "code": "2105079.IB",
+      "trade_date": "2024-09-30",
+      "clean_abs": 0.009759548263573947,
+      "duration_abs": 0.002991383955507132,
+      "dv01_abs": 5.879690387589065e-05,
+      "explicit_cashflow_count": 60,
+      "ciop_net_price": 121.771,
+      "calc_clean_price": 121.76124045173643,
+      "fit_error": 0.0
+    },
+    {
+      "code": "2105714.IB",
+      "trade_date": "2024-02-26",
+      "clean_abs": 0.009680305992290528,
+      "duration_abs": 0.0033016853824872072,
+      "dv01_abs": 1.602795128317902e-05,
+      "explicit_cashflow_count": 40,
+      "ciop_net_price": 108.5774,
+      "calc_clean_price": 108.5677196940077,
+      "fit_error": 0.0
+    },
+    {
+      "code": "2105572.IB",
+      "trade_date": "2024-01-22",
+      "clean_abs": 0.009661370318426066,
+      "duration_abs": 0.003156171697693999,
+      "dv01_abs": 3.6695497216049366e-05,
+      "explicit_cashflow_count": 40,
+      "ciop_net_price": 106.515,
+      "calc_clean_price": 106.50533862968157,
+      "fit_error": 0.0
+    }
+  ]
+}

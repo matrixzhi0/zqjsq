@@ -1,0 +1,37 @@
+{
+  "sample_terms": {
+    "code": "809239.IB",
+    "name": "25四川26",
+    "issue_date": "2025-05-13",
+    "maturity_date": "2032-05-13",
+    "coupon_rate_pct": 1.7,
+    "coupon_frequency": 1,
+    "inferred_original_tenor_years": 7.0,
+    "frequency_fit_error": 0.000175,
+    "issue_code": "809239.IB",
+    "source_table": "ibh_fct_bond_daily_features"
+  },
+  "ciop_reference": {
+    "trade_date": "2025-06-30",
+    "yield_pct": 1.7073,
+    "net_price": 99.9516,
+    "modified_duration": 6.4201,
+    "convexity": 48.8604,
+    "vobp": 0.0643
+  },
+  "calculator_output": {
+    "clean_price": 99.951225,
+    "dirty_price": 100.174787,
+    "accrued_interest": 0.223562,
+    "ytm_pct": 1.7073,
+    "modified_duration": 6.417539,
+    "dv01": 0.064288,
+    "convexity": 48.823939
+  },
+  "diff_vs_ciop": {
+    "clean_price": -0.000375,
+    "modified_duration": -0.002561,
+    "convexity": -0.036461,
+    "dv01_minus_vobp": -1.2e-05
+  }
+}

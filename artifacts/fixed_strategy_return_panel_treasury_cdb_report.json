@@ -1,0 +1,15 @@
+{
+  "source_csv": "outputs/fixed_strategy_return_panel.csv",
+  "output_csv": "outputs/fixed_strategy_return_panel_treasury_cdb.csv",
+  "row_count": 15336,
+  "bucket_counts": {
+    "treasury": 9342,
+    "cdb": 5994
+  },
+  "strategy_counts": {
+    "roll_short": 8520,
+    "long_fixed": 6816
+  },
+  "min_start_date": "2024-01-02",
+  "max_start_date": "2025-05-23"
+}

@@ -1,0 +1,28 @@
+name: benchmark_daily
+description: Short-rate and benchmark fixing data used by FRN and funding legs.
+source_tables:
+  - wind_time_series_values
+allowed_sources:
+  - WindEDB_FR007
+fields:
+  - name: source
+    type: string
+    required: true
+  - name: obs_time
+    type: date
+    required: true
+  - name: wind_code
+    type: string
+    required: true
+  - name: value_num
+    type: number
+    required: false
+  - name: curve_kind
+    type: string
+    required: false
+  - name: tenor_label
+    type: string
+    required: false
+  - name: tenor_years
+    type: number
+    required: false

@@ -1,0 +1,47 @@
+{
+  "sample_terms": {
+    "code": "259916.IB",
+    "name": "25贴现国债16",
+    "issue_date": "2025-03-13",
+    "maturity_date": "2025-09-11",
+    "coupon_rate_pct": 1.6031,
+    "coupon_frequency": 0,
+    "inferred_original_tenor_years": 0.5,
+    "frequency_fit_error": 0.0,
+    "issue_code": "259916.IB",
+    "source_table": "wind_bond_issue_primary"
+  },
+  "ciop_reference": {
+    "trade_date": "2025-05-23",
+    "yield_pct": 1.41,
+    "net_price": 99.2637,
+    "modified_duration": 0.3028,
+    "convexity": 0.1834,
+    "vobp": 0.003
+  },
+  "calculator_output": {
+    "clean_price": 99.265592,
+    "dirty_price": 99.573036,
+    "accrued_interest": 0.307444,
+    "ytm_pct": 1.41,
+    "modified_duration": 0.302811,
+    "dv01": 0.003015,
+    "convexity": 0.183389
+  },
+  "diff_vs_ciop": {
+    "clean_price": 0.001892,
+    "modified_duration": 1.1e-05,
+    "convexity": -1.1e-05,
+    "dv01_minus_vobp": 1.5e-05
+  },
+  "primary_issue_match": {
+    "primary_code": "259916.IB",
+    "bond_short_name": "25贴现国债16",
+    "issue_start_date": "2025-03-12",
+    "interest_start_date": "2025-03-13",
+    "due_date": "2025-09-11",
+    "coupon_rate_pct": 1.6031,
+    "pay_interest_num": null,
+    "match_score": 0.219886
+  }
+}

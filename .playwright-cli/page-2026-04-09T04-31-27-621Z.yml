@@ -1,0 +1,148 @@
+- generic [ref=e2]:
+  - generic [ref=e4]:
+    - img [ref=e5]
+    - generic [ref=e7]:
+      - link "首页" [ref=e8] [cursor=pointer]:
+        - /url: /gwstatic/static/ds_web/quantapi-web/
+        - generic [ref=e9]: 首页
+      - link "下载中心" [ref=e10] [cursor=pointer]:
+        - /url: /gwstatic/static/ds_web/quantapi-web/download.html
+        - generic [ref=e11]: 下载中心
+      - link "应用示例" [ref=e12] [cursor=pointer]:
+        - /url: /gwstatic/static/ds_web/quantapi-web/example.html
+        - generic [ref=e13]: 应用示例
+      - link "帮助中心" [ref=e14] [cursor=pointer]:
+        - /url: /gwstatic/static/ds_web/quantapi-web/help-center.html
+        - generic [ref=e15]: 帮助中心
+    - button "Search" [ref=e16] [cursor=pointer]:
+      - generic [ref=e17]:
+        - img [ref=e18]
+        - generic [ref=e20]: 搜索文档
+      - generic [ref=e21]:
+        - generic [ref=e22]: Ctrl
+        - generic [ref=e23]: K
+    - generic [ref=e24]:
+      - link "登录" [active] [ref=e25] [cursor=pointer]:
+        - /url: javascript:void(0);
+      - link "申请试用" [ref=e27] [cursor=pointer]:
+        - /url: javascript:void(0);
+  - generic [ref=e30]:
+    - generic [ref=e35] [cursor=pointer]: 立即使用
+    - generic [ref=e36]:
+      - generic [ref=e37]: 产品应用
+      - generic [ref=e40]:
+        - generic [ref=e41] [cursor=pointer]:
+          - generic [ref=e43]: 量化策略回测
+          - generic [ref=e44]: 获取历史数据，应用于量化策略回测，实现策略优化
+        - generic [ref=e45] [cursor=pointer]:
+          - generic [ref=e47]: 市场动态监控
+          - generic [ref=e48]: 获取实时资讯，公告，买卖点位直观查询
+        - generic [ref=e49] [cursor=pointer]:
+          - generic [ref=e51]: 个性应用开发
+          - generic [ref=e52]: 获取各类数据，定制化开发应用或报表，支持多样化开发环境
+    - generic [ref=e53]:
+      - generic [ref=e54]: 产品优势
+      - generic [ref=e59]:
+        - generic [ref=e60] [cursor=pointer]:
+          - generic [ref=e61]:
+            - text: 海量数据
+            - generic [ref=e62]: /金融市场数据全覆盖
+          - generic [ref=e64]:
+            - paragraph [ref=e65]: 多品种覆盖股票、基金、债券、期货等各个金融市场
+            - paragraph [ref=e66]: 多分类囊括基本资料、财务报告、股本信息、估值指标等各项指标
+            - paragraph [ref=e67]: 多维度市场维度、证监会维度、地域维度等不同角度的数据切片
+            - paragraph [ref=e68]: 多频率涵盖日频、周频、分时、秒级的高频数据，行情数据涉及历史数据
+        - generic [ref=e70] [cursor=pointer]:
+          - text: 自定义环境
+          - generic [ref=e71]: /支持windows/linux系统，7种编程语言
+        - generic [ref=e74] [cursor=pointer]:
+          - text: 直观可视化
+          - generic [ref=e75]: /可视化界面直观高效调用函数获取数据
+        - generic [ref=e78] [cursor=pointer]:
+          - text: 安全灵活
+          - generic [ref=e79]: /基于本地策略与数据方案
+    - generic [ref=e81]:
+      - generic [ref=e82]: 数据类型介绍
+      - generic [ref=e86]:
+        - generic [ref=e88] [cursor=pointer]:
+          - generic [ref=e89]: 基础数据
+          - generic [ref=e90]: 提供全面的金融品种海量数据，涵盖财务及相关估值衍生数据、基本资料、行情数据等
+        - generic [ref=e92] [cursor=pointer]:
+          - generic [ref=e93]: 日期序列
+          - generic [ref=e94]: 在基础数据基础上，支持以时间维度快速提取。
+        - generic [ref=e96] [cursor=pointer]:
+          - generic [ref=e97]: 板块成分及报表
+          - generic [ref=e98]: 2000+张报表覆盖股票、基金、债券、期货、期权、宏观等标准化报表。
+        - generic [ref=e100] [cursor=pointer]:
+          - generic [ref=e101]: 经济数据库
+          - generic [ref=e102]: 千万级别宏观指标数据，包含行业数据、全球经济、区域经济、利率走势等各类数据。
+        - generic [ref=e104] [cursor=pointer]:
+          - generic [ref=e105]: 高频序列
+          - generic [ref=e106]: 支持股票、基金、债券、指数、期货等金融品种日内、历史分钟K线数据。
+        - generic [ref=e108] [cursor=pointer]:
+          - generic [ref=e109]: 行情数据
+          - generic [ref=e110]: 覆盖全球主流交易所日行情数据
+        - generic [ref=e112] [cursor=pointer]:
+          - generic [ref=e113]: 组合管理
+          - generic [ref=e114]: 支持自建资产组合、净值分析，实时跟踪组合动态。
+        - generic [ref=e116] [cursor=pointer]:
+          - generic [ref=e117]: 特色数据
+          - generic [ref=e118]: 涵盖同花顺特色功能函数问财、行情联动、公告函数等。
+        - generic [ref=e120] [cursor=pointer]:
+          - generic [ref=e121]: 快照数据
+          - generic [ref=e122]: 主要国内期货行情数据
+        - generic [ref=e124] [cursor=pointer]:
+          - generic [ref=e125]: 增值服务
+          - generic [ref=e126]: 基于同花顺特色数据的实时估值、智能投研、财经早餐、AI等。
+        - generic [ref=e128] [cursor=pointer]:
+          - generic [ref=e129]: 工具函数
+          - generic [ref=e130]: 多样的工具箱，日期查询，AI翻译等。
+        - generic [ref=e133] [cursor=pointer]: ......
+    - generic [ref=e135]: 合作伙伴
+  - generic [ref=e141]:
+    - generic [ref=e142]:
+      - generic [ref=e145]:
+        - paragraph [ref=e146]: 联系热线
+        - heading "952555" [level=3] [ref=e147]
+      - generic [ref=e148]:
+        - paragraph [ref=e149]: 友情链接
+        - heading "同花顺iFinD | 同花顺私募之家" [level=4] [ref=e150]:
+          - link "同花顺iFinD" [ref=e151] [cursor=pointer]:
+            - /url: //ft.10jqka.com.cn
+          - generic [ref=e152]: "|"
+          - link "同花顺私募之家" [ref=e153] [cursor=pointer]:
+            - /url: //www.forfunds.cn
+      - generic [ref=e154]:
+        - paragraph [ref=e155]: 公司总部
+        - heading "浙江省杭州市余杭区五常街道同顺街18号同花顺大楼" [level=4] [ref=e156]
+      - generic [ref=e159]: 扫描关注iFind
+    - generic [ref=e160]:
+      - text: Copyright Zhejiang RoyalFlush Network Technology Co.,Ltd.All rights reserved.浙江同花顺网络科技有限公司版权所有
+      - link "浙ICP备10056399号-27" [ref=e161] [cursor=pointer]:
+        - /url: https://beian.miit.gov.cn
+      - link "浙金信备〔2021〕1号" [ref=e162] [cursor=pointer]:
+        - /url: http://fisbaobei.ifcert.cn
+  - list [ref=e164]:
+    - listitem [ref=e165] [cursor=pointer]:
+      - generic [ref=e167]: 申请试用
+    - listitem [ref=e168] [cursor=pointer]:
+      - generic [ref=e170]: 联系热线
+    - listitem [ref=e171] [cursor=pointer]:
+      - generic [ref=e173]: 关注我们
+  - generic [ref=e175]:
+    - iframe [ref=e176]:
+      - generic [ref=f1e4]:
+        - link [ref=f1e5] [cursor=pointer]:
+          - /url: javascript:void(0);
+        - link "密码登录" [ref=f1e9] [cursor=pointer]:
+          - /url: javascript:void(0);
+        - generic [ref=f1e11]:
+          - generic [ref=f1e12]:
+            - generic [ref=f1e13]: 用户名
+            - textbox "请输入用户名" [ref=f1e14]
+          - generic [ref=f1e15]:
+            - generic [ref=f1e16]: 密码
+            - textbox "请输入密码" [ref=f1e17]
+          - generic [ref=f1e21] [cursor=pointer]: 7天内免密登录
+          - generic [ref=f1e22]: 登 录
+    - generic "关闭" [ref=e177] [cursor=pointer]
